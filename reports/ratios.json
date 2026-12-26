@@ -1,0 +1,1614 @@
+{
+  "v_ky23mlae1": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_ky23mlae1.htm",
+    "observationsPx": {
+      "width": 165,
+      "height": 487,
+      "lens": 122
+    },
+    "estimatedMm": {
+      "width": 403,
+      "height": 1190,
+      "depth": 212,
+      "lens": 300,
+      "pitch": 370,
+      "hoodLength": 360,
+      "corner": 49
+    },
+    "aspectDeltaPercent": 0,
+    "lensHeightDeltaPercent": 0.6,
+    "meshLod2Mm": [
+      403,
+      1190,
+      594
+    ],
+    "sheet": "reports/views/v_ky23mlae1.jpg",
+    "note": "正面比の差が約9%あったため幅・灯間隔・扉の段差を見直した。後面三山の裾は再確認が必要。"
+  },
+  "h_kot14sutk55": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_h/h_kot14sutk55.htm",
+    "observationsPx": {
+      "width": 204,
+      "height": 70,
+      "lens": 52
+    },
+    "estimatedMm": {
+      "width": 987,
+      "height": 332,
+      "depth": 54,
+      "lens": 250,
+      "pitch": 325,
+      "hoodLength": 0,
+      "corner": 48
+    },
+    "aspectDeltaPercent": 2,
+    "lensHeightDeltaPercent": 1.4,
+    "meshLod2Mm": [
+      987,
+      332,
+      59
+    ],
+    "sheet": "reports/views/h_kot14sutk55.jpg",
+    "note": "青黄7周と赤6周を分離。背板の段差と表面の縦筋は近似。"
+  },
+  "ya_kyt14mspk32_3": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_ya_sho/ya_kyt14mspk32_3.htm",
+    "observationsPx": {
+      "width": 211,
+      "height": 69,
+      "lens": 56
+    },
+    "estimatedMm": {
+      "width": 1140,
+      "height": 375,
+      "depth": 92,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 318,
+      "corner": 84
+    },
+    "aspectDeltaPercent": -0.6,
+    "lensHeightDeltaPercent": -1.4,
+    "meshLod2Mm": [
+      1140,
+      375,
+      415
+    ],
+    "sheet": "reports/views/ya_kyt14mspk32_3.jpg",
+    "note": "3方向の各2列を確認。後面のプレス深さと穴径は未確認。"
+  },
+  "ho_ky30la11": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_ho_sho/ho_ky30la11.htm",
+    "observationsPx": {
+      "width": 82,
+      "height": 155,
+      "lens": 59
+    },
+    "estimatedMm": {
+      "width": 345,
+      "height": 658,
+      "depth": 211,
+      "lens": 250,
+      "pitch": 312,
+      "hoodLength": 188,
+      "corner": 46
+    },
+    "aspectDeltaPercent": -0.9,
+    "lensHeightDeltaPercent": -0.2,
+    "meshLod2Mm": [
+      345,
+      658,
+      432
+    ],
+    "sheet": "reports/views/ho_ky30la11.jpg",
+    "note": "共通窓枠と台形背面を確認。電球時の地色と歩行姿勢に差がある。"
+  },
+  "v_kyumac1": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyumac1.htm",
+    "observationsPx": {
+      "width": 168,
+      "height": 500,
+      "lens": 124
+    },
+    "estimatedMm": {
+      "width": 402,
+      "height": 1200,
+      "depth": 184,
+      "lens": 300,
+      "pitch": 369,
+      "hoodLength": 350,
+      "corner": 52
+    },
+    "aspectDeltaPercent": -0.3,
+    "lensHeightDeltaPercent": 0.8,
+    "meshLod2Mm": [
+      402,
+      1200,
+      556
+    ],
+    "sheet": "reports/views/v_kyumac1.jpg",
+    "note": "図鑑分類と銘板形式が異なる例。幅を見直した。裏の下端の凹部は未再現。"
+  },
+  "v_kyumatk1": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyumatk1.htm",
+    "observationsPx": {
+      "width": 64,
+      "height": 188,
+      "lens": 53
+    },
+    "estimatedMm": {
+      "width": 360,
+      "height": 1065,
+      "depth": 107,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 355,
+      "corner": 15
+    },
+    "aspectDeltaPercent": -0.7,
+    "lensHeightDeltaPercent": -0.1,
+    "meshLod2Mm": [
+      360,
+      1065,
+      470
+    ],
+    "sheet": "reports/views/v_kyumatk1.jpg",
+    "note": "角丸の欠落と遠距離の全高を修正。反射防止パターンは近似。"
+  },
+  "v_kyt14mspk2": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyt14mspk2.htm",
+    "observationsPx": {
+      "width": 59,
+      "height": 178,
+      "lens": 47
+    },
+    "estimatedMm": {
+      "width": 380,
+      "height": 1135,
+      "depth": 90,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 276,
+      "corner": 74
+    },
+    "aspectDeltaPercent": 1,
+    "lensHeightDeltaPercent": 0.1,
+    "meshLod2Mm": [
+      380,
+      1135,
+      371
+    ],
+    "sheet": "reports/views/v_kyt14mspk2.jpg",
+    "note": "縦のプレスと外周を確認。庇の先端と穴列のピッチは再確認が必要。"
+  },
+  "v_kyt14mssk2": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyt14mssk2.htm",
+    "observationsPx": {
+      "width": 54,
+      "height": 165,
+      "lens": 47
+    },
+    "estimatedMm": {
+      "width": 355,
+      "height": 1054,
+      "depth": 85,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 136,
+      "corner": 13
+    },
+    "aspectDeltaPercent": 2.9,
+    "lensHeightDeltaPercent": -0.1,
+    "meshLod2Mm": [
+      355,
+      1054,
+      229
+    ],
+    "sheet": "reports/views/v_kyt14mssk2.jpg",
+    "note": "短い庇と個別扉を確認。上下接続板の幅と金具形状は近似。"
+  },
+  "v_kot14mutk32": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_3v/v_kot14mutk32.htm",
+    "observationsPx": {
+      "width": 60,
+      "height": 168,
+      "lens": 44
+    },
+    "estimatedMm": {
+      "width": 403,
+      "height": 1152,
+      "depth": 52,
+      "lens": 300,
+      "pitch": 353,
+      "hoodLength": 0,
+      "corner": 69
+    },
+    "aspectDeltaPercent": -2,
+    "lensHeightDeltaPercent": -0.6,
+    "meshLod2Mm": [
+      403,
+      1152,
+      57
+    ],
+    "sheet": "reports/views/v_kot14mutk32.jpg",
+    "note": "フラット縦型。銘板の判読が不確かで形式末尾の疑問符を保持。"
+  },
+  "h_sdt14mhl1c2": {
+    "source": "https://sig-nal-z.com/sig_cole/sid_h/h_sdt14mhl1c2.htm",
+    "observationsPx": {
+      "width": 190,
+      "height": 64,
+      "lens": 46
+    },
+    "estimatedMm": {
+      "width": 1240,
+      "height": 421,
+      "depth": 105,
+      "lens": 300,
+      "pitch": 380,
+      "hoodLength": 0,
+      "corner": 52
+    },
+    "aspectDeltaPercent": -0.8,
+    "lensHeightDeltaPercent": -0.9,
+    "meshLod2Mm": [
+      1240,
+      421,
+      111
+    ],
+    "sheet": "reports/views/h_sdt14mhl1c2.jpg",
+    "note": "前板の左右のカーブは丸隅で近似。側板の折返しを要確認。"
+  },
+  "h_nst14s1189": {
+    "source": "https://sig-nal-z.com/sig_cole/nsig_h/h_nst14s1189.htm",
+    "observationsPx": {
+      "width": 185,
+      "height": 54,
+      "lens": 42
+    },
+    "estimatedMm": {
+      "width": 1090,
+      "height": 320,
+      "depth": 52,
+      "lens": 250,
+      "pitch": 301,
+      "hoodLength": 228,
+      "corner": 8
+    },
+    "aspectDeltaPercent": -0.6,
+    "lensHeightDeltaPercent": 0.4,
+    "meshLod2Mm": [
+      1090,
+      320,
+      289
+    ],
+    "sheet": "reports/views/h_nst14s1189.jpg",
+    "note": "試作の延長板あり。扉のビス位置と庇端の折りが未確定。"
+  },
+  "v_ko0sscl": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_3v/v_ko0sscl.htm",
+    "observationsPx": {
+      "width": 51,
+      "height": 141,
+      "lens": 38
+    },
+    "estimatedMm": {
+      "width": 273,
+      "height": 746,
+      "depth": 149,
+      "lens": 200,
+      "pitch": 239,
+      "hoodLength": 210,
+      "corner": 64
+    },
+    "aspectDeltaPercent": 1.2,
+    "lensHeightDeltaPercent": -0.5,
+    "meshLod2Mm": [
+      273,
+      746,
+      368
+    ],
+    "sheet": "reports/views/v_ko0sscl.jpg",
+    "note": "八角輪郭を確認。自転車専用のレンズユニット内部は未再現。"
+  },
+  "h_ks23mla1": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_h/h_ks23mla1.htm",
+    "observationsPx": {
+      "width": 187,
+      "height": 64,
+      "lens": 51
+    },
+    "estimatedMm": {
+      "width": 1103,
+      "height": 381,
+      "depth": 196,
+      "lens": 300,
+      "pitch": 349,
+      "hoodLength": 356,
+      "corner": 59
+    },
+    "aspectDeltaPercent": -0.9,
+    "lensHeightDeltaPercent": -1.2,
+    "meshLod2Mm": [
+      1103,
+      381,
+      574
+    ],
+    "sheet": "reports/views/h_ks23mla1.jpg",
+    "note": "横向きの張り出しと網目を確認。下面締結列と支持棒に差がある。"
+  },
+  "h_ko0sk10": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko0sk10.htm",
+    "observationsPx": {
+      "width": 151,
+      "height": 52,
+      "lens": 40
+    },
+    "estimatedMm": {
+      "width": 955,
+      "height": 330,
+      "depth": 155,
+      "lens": 250,
+      "pitch": 310,
+      "hoodLength": 374,
+      "corner": 9
+    },
+    "aspectDeltaPercent": -0.3,
+    "lensHeightDeltaPercent": -1.5,
+    "meshLod2Mm": [
+      955,
+      330,
+      561
+    ],
+    "sheet": "reports/views/h_ko0sk10.jpg",
+    "note": "全周の庇と背面を確認。腐食は参考個体に特有で標準に含めない。"
+  },
+  "h_ko24mp2z": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko24mp2z.htm",
+    "observationsPx": {
+      "width": 170,
+      "height": 57,
+      "lens": 45
+    },
+    "estimatedMm": {
+      "width": 1130,
+      "height": 384,
+      "depth": 178,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 348,
+      "corner": 165
+    },
+    "aspectDeltaPercent": -1.3,
+    "lensHeightDeltaPercent": -1,
+    "meshLod2Mm": [
+      1130,
+      384,
+      557
+    ],
+    "sheet": "reports/views/h_ko24mp2z.jpg",
+    "note": "左右曲面と下ラッチを確認。二重光学系は表面模様のみ近似。"
+  },
+  "h_nsum1133a": {
+    "source": "https://sig-nal-z.com/sig_cole/nsig_h/h_nsum1133a.htm",
+    "observationsPx": {
+      "width": 183,
+      "height": 61,
+      "lens": 52
+    },
+    "estimatedMm": {
+      "width": 1060,
+      "height": 355,
+      "depth": 82,
+      "lens": 300,
+      "pitch": 332,
+      "hoodLength": 114,
+      "corner": 40
+    },
+    "aspectDeltaPercent": -0.5,
+    "lensHeightDeltaPercent": -0.9,
+    "meshLod2Mm": [
+      1057,
+      355,
+      204
+    ],
+    "sheet": "reports/views/h_nsum1133a.jpg",
+    "note": "面取りの深さ、底面の中央くぼみとレンズ外周の間隔を要再確認。"
+  },
+  "h_nst14m1176g": {
+    "source": "https://sig-nal-z.com/sig_cole/nsig_h/h_nst14m1176g.htm",
+    "observationsPx": {
+      "width": 168,
+      "height": 61,
+      "lens": 47
+    },
+    "estimatedMm": {
+      "width": 1070,
+      "height": 388,
+      "depth": 118,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 145,
+      "corner": 33
+    },
+    "aspectDeltaPercent": 0.1,
+    "lensHeightDeltaPercent": 0.4,
+    "meshLod2Mm": [
+      1067,
+      388,
+      271
+    ],
+    "sheet": "reports/views/h_nst14m1176g.jpg",
+    "note": "10周と丸い各窓を確認。背面の曲率と側部段差は近似。"
+  },
+  "h_mt0mf10": {
+    "source": "https://sig-nal-z.com/sig_cole/mat_h/h_mt0mf10.htm",
+    "observationsPx": {
+      "width": 170,
+      "height": 61,
+      "lens": 46
+    },
+    "estimatedMm": {
+      "width": 1110,
+      "height": 403,
+      "depth": 202,
+      "lens": 300,
+      "pitch": 351,
+      "hoodLength": 399,
+      "corner": 185
+    },
+    "aspectDeltaPercent": -1.2,
+    "lensHeightDeltaPercent": -1.3,
+    "meshLod2Mm": [
+      1110,
+      403,
+      632
+    ],
+    "sheet": "reports/views/h_mt0mf10.jpg",
+    "note": "FRP長円胴と二本の隔壁を確認。端面の傾きに差がある。"
+  },
+  "h_sb0mp11": {
+    "source": "https://sig-nal-z.com/sig_cole/skb_h/h_sb0mp11.htm",
+    "observationsPx": {
+      "width": 180,
+      "height": 60,
+      "lens": 49
+    },
+    "estimatedMm": {
+      "width": 1100,
+      "height": 373,
+      "depth": 146,
+      "lens": 300,
+      "pitch": 336,
+      "hoodLength": 317,
+      "corner": 172
+    },
+    "aspectDeltaPercent": -1.7,
+    "lensHeightDeltaPercent": -1.5,
+    "meshLod2Mm": [
+      1100,
+      373,
+      494
+    ],
+    "sheet": "reports/views/h_sb0mp11.jpg",
+    "note": "丸い外周と下留具を確認。側方への張出しは簡略化。"
+  },
+  "h_swumak1": {
+    "source": "https://sig-nal-z.com/sig_cole/sei_h/h_swumak1.htm",
+    "observationsPx": {
+      "width": 178,
+      "height": 56,
+      "lens": 45
+    },
+    "estimatedMm": {
+      "width": 1175,
+      "height": 374,
+      "depth": 189,
+      "lens": 300,
+      "pitch": 362,
+      "hoodLength": 318,
+      "corner": 38
+    },
+    "aspectDeltaPercent": -1.2,
+    "lensHeightDeltaPercent": -0.2,
+    "meshLod2Mm": [
+      1169,
+      374,
+      515
+    ],
+    "sheet": "reports/views/h_swumak1.jpg",
+    "note": "三室の後部突出を確認。側板の奥行と取付金具は再確認が必要。"
+  },
+  "v_ky23mkode1b": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_ky23mkode1b.htm",
+    "observationsPx": {
+      "width": 53,
+      "height": 156,
+      "lens": 42
+    },
+    "estimatedMm": {
+      "width": 369,
+      "height": 1110,
+      "depth": 197,
+      "lens": 300,
+      "pitch": 347,
+      "hoodLength": 370,
+      "corner": 72
+    },
+    "aspectDeltaPercent": -2.2,
+    "lensHeightDeltaPercent": 0.4,
+    "meshLod2Mm": [
+      370,
+      1110,
+      575
+    ],
+    "sheet": "reports/views/v_ky23mkode1b.jpg",
+    "note": "札幌の上段長庇。中下段の庇、光学部周囲と端面の丸みは推定。"
+  },
+  "v_kyumkode2b": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyumkode2b.htm",
+    "observationsPx": {
+      "width": 51,
+      "height": 153,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 373,
+      "height": 1110,
+      "depth": 207,
+      "lens": 300,
+      "pitch": 345,
+      "hoodLength": 360,
+      "corner": 76
+    },
+    "aspectDeltaPercent": 0.8,
+    "lensHeightDeltaPercent": 0.9,
+    "meshLod2Mm": [
+      373,
+      1110,
+      575
+    ],
+    "sheet": "reports/views/v_kyumkode2b.jpg",
+    "note": "札幌の側方穴付きD型。上段長庇。背面の支持棒は含めない。"
+  },
+  "v_ky23mla1": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_ky23mla1.htm",
+    "observationsPx": {
+      "width": 167,
+      "height": 495,
+      "lens": 123
+    },
+    "estimatedMm": {
+      "width": 402,
+      "height": 1190,
+      "depth": 211,
+      "lens": 300,
+      "pitch": 365,
+      "hoodLength": 356,
+      "corner": 42
+    },
+    "aspectDeltaPercent": 0.1,
+    "lensHeightDeltaPercent": 1.5,
+    "meshLod2Mm": [
+      402,
+      1190,
+      589
+    ],
+    "sheet": "reports/views/v_ky23mla1.jpg",
+    "note": "岩見沢の網目。幅と灯間隔を修正。前枠の角は再確認が必要。"
+  },
+  "v_kyt14mssk3": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyt14mssk3.htm",
+    "observationsPx": {
+      "width": 53,
+      "height": 154,
+      "lens": 43
+    },
+    "estimatedMm": {
+      "width": 367,
+      "height": 1069,
+      "depth": 83,
+      "lens": 300,
+      "pitch": 355,
+      "hoodLength": 323,
+      "corner": 18
+    },
+    "aspectDeltaPercent": -0.2,
+    "lensHeightDeltaPercent": 0.5,
+    "meshLod2Mm": [
+      367,
+      1069,
+      414
+    ],
+    "sheet": "reports/views/v_kyt14mssk3.jpg",
+    "note": "背面のプレスと長庇を確認。菱形配列の素子数は近似。"
+  },
+  "v_kyk22sssk4": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyk22sssk4.htm",
+    "observationsPx": {
+      "width": 51,
+      "height": 147,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 304,
+      "height": 907,
+      "depth": 77,
+      "lens": 250,
+      "pitch": 301,
+      "hoodLength": 191,
+      "corner": 13
+    },
+    "aspectDeltaPercent": -3.4,
+    "lensHeightDeltaPercent": -1.2,
+    "meshLod2Mm": [
+      304,
+      907,
+      276
+    ],
+    "sheet": "reports/views/v_kyk22sssk4.jpg",
+    "note": "250 mmの窓と短い庇を確認。アルミの裏面の段は再確認が必要。"
+  },
+  "v_kyt14mspk3": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_3v/v_kyt14mspk3.htm",
+    "observationsPx": {
+      "width": 51,
+      "height": 149,
+      "lens": 40
+    },
+    "estimatedMm": {
+      "width": 381,
+      "height": 1130,
+      "depth": 91,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 351,
+      "corner": 74
+    },
+    "aspectDeltaPercent": -1.5,
+    "lensHeightDeltaPercent": -1.1,
+    "meshLod2Mm": [
+      381,
+      1130,
+      447
+    ],
+    "sheet": "reports/views/v_kyt14mspk3.jpg",
+    "note": "長庇と一枚扉を確認。面拡散の光学模様と取付穴に差がある。"
+  },
+  "v_kot14sutk44": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_3v/v_kot14sutk44.htm",
+    "observationsPx": {
+      "width": 172,
+      "height": 493,
+      "lens": 127
+    },
+    "estimatedMm": {
+      "width": 336,
+      "height": 968,
+      "depth": 55,
+      "lens": 250,
+      "pitch": 318,
+      "hoodLength": 0,
+      "corner": 48
+    },
+    "aspectDeltaPercent": -0.5,
+    "lensHeightDeltaPercent": 0.3,
+    "meshLod2Mm": [
+      336,
+      968,
+      60
+    ],
+    "sheet": "reports/views/v_kot14sutk44.jpg",
+    "note": "幅と高さを再検討。背面の導入口の位置を調整。銘板の位置は暫定。"
+  },
+  "ya_kot14sutc22_1": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ya_sho/ya_kot14sutc22_1.htm",
+    "observationsPx": {
+      "width": 135,
+      "height": 145,
+      "lens": 108
+    },
+    "estimatedMm": {
+      "width": 315,
+      "height": 338,
+      "depth": 51,
+      "lens": 250,
+      "pitch": null,
+      "hoodLength": 0,
+      "corner": 51
+    },
+    "aspectDeltaPercent": 0.1,
+    "lensHeightDeltaPercent": -0.7,
+    "meshLod2Mm": [
+      315,
+      338,
+      62
+    ],
+    "sheet": "reports/views/ya_kot14sutc22_1.jpg",
+    "note": "右1灯の薄型。裏蓋のくぼみと表示板位置は近似。"
+  },
+  "ya_kyt14mspk32_1": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_ya_sho/ya_kyt14mspk32_1.htm",
+    "observationsPx": {
+      "width": 130,
+      "height": 144,
+      "lens": 110
+    },
+    "estimatedMm": {
+      "width": 356,
+      "height": 393,
+      "depth": 95,
+      "lens": 300,
+      "pitch": null,
+      "hoodLength": 310,
+      "corner": 32
+    },
+    "aspectDeltaPercent": 0.3,
+    "lensHeightDeltaPercent": -0.1,
+    "meshLod2Mm": [
+      356,
+      393,
+      410
+    ],
+    "sheet": "reports/views/ya_kyt14mspk32_1.jpg",
+    "note": "右1灯の裏面に横リブ。下辺の厚みを要確認。"
+  },
+  "ya_seumtk2_1": {
+    "source": "https://sig-nal-z.com/sig_cole/sei_ya_sho/ya_seumtk2_1.htm",
+    "observationsPx": {
+      "width": 130,
+      "height": 129,
+      "lens": 105
+    },
+    "estimatedMm": {
+      "width": 362,
+      "height": 372,
+      "depth": 93,
+      "lens": 300,
+      "pitch": null,
+      "hoodLength": 312,
+      "corner": 51
+    },
+    "aspectDeltaPercent": -3.4,
+    "lensHeightDeltaPercent": -0.9,
+    "meshLod2Mm": [
+      360,
+      372,
+      413
+    ],
+    "sheet": "reports/views/ya_seumtk2_1.jpg",
+    "note": "単灯の円形背面と金具を確認。素子間隔は推定。"
+  },
+  "ya_seumtk2_2": {
+    "source": "https://sig-nal-z.com/sig_cole/sei_ya_sho/ya_seumtk2_2.htm",
+    "observationsPx": {
+      "width": 105,
+      "height": 54,
+      "lens": 44
+    },
+    "estimatedMm": {
+      "width": 714,
+      "height": 371,
+      "depth": 94,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 310,
+      "corner": 49
+    },
+    "aspectDeltaPercent": -1,
+    "lensHeightDeltaPercent": -0.8,
+    "meshLod2Mm": [
+      712,
+      371,
+      412
+    ],
+    "sheet": "reports/views/ya_seumtk2_2.jpg",
+    "note": "直進・右折2灯。左右側面とケーブル入口は近似。"
+  },
+  "ya_seumtk2_3": {
+    "source": "https://sig-nal-z.com/sig_cole/sei_ya_sho/ya_seumtk2_3.htm",
+    "observationsPx": {
+      "width": 164,
+      "height": 56,
+      "lens": 45
+    },
+    "estimatedMm": {
+      "width": 1078,
+      "height": 373,
+      "depth": 94,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 315,
+      "corner": 51
+    },
+    "aspectDeltaPercent": -1.3,
+    "lensHeightDeltaPercent": 0.1,
+    "meshLod2Mm": [
+      1076,
+      373,
+      417
+    ],
+    "sheet": "reports/views/ya_seumtk2_3.jpg",
+    "note": "3灯の箱割りを確認。後面は支持棒に隠れるため要追加資料。"
+  },
+  "ya_ko0sk10_1": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ya_sho/ya_ko0sk10_1.htm",
+    "observationsPx": {
+      "width": 132,
+      "height": 136,
+      "lens": 102
+    },
+    "estimatedMm": {
+      "width": 323,
+      "height": 331,
+      "depth": 175,
+      "lens": 250,
+      "pitch": null,
+      "hoodLength": 328,
+      "corner": 7
+    },
+    "aspectDeltaPercent": 0.5,
+    "lensHeightDeltaPercent": 0.7,
+    "meshLod2Mm": [
+      323,
+      331,
+      511
+    ],
+    "sheet": "reports/views/ya_ko0sk10_1.jpg",
+    "note": "形式と製造年月は判読不能。背面の錐台と三角模様を要再確認。"
+  },
+  "ya_ko23mk31_1": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ya_sho/ya_ko23mk31_1.htm",
+    "observationsPx": {
+      "width": 142,
+      "height": 148,
+      "lens": 122
+    },
+    "estimatedMm": {
+      "width": 347,
+      "height": 365,
+      "depth": 193,
+      "lens": 300,
+      "pitch": null,
+      "hoodLength": 323,
+      "corner": 6
+    },
+    "aspectDeltaPercent": -0.9,
+    "lensHeightDeltaPercent": -0.3,
+    "meshLod2Mm": [
+      347,
+      365,
+      524
+    ],
+    "sheet": "reports/views/ya_ko23mk31_1.jpg",
+    "note": "右1灯の長い庇。消灯時に見えるドットパターンの精度が低い。"
+  },
+  "ya_ko24mp22_3": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ya_sho/ya_ko24mp22_3.htm",
+    "observationsPx": {
+      "width": 179,
+      "height": 61,
+      "lens": 48
+    },
+    "estimatedMm": {
+      "width": 1118,
+      "height": 386,
+      "depth": 183,
+      "lens": 300,
+      "pitch": 347,
+      "hoodLength": 320,
+      "corner": 173
+    },
+    "aspectDeltaPercent": -1.3,
+    "lensHeightDeltaPercent": -1.2,
+    "meshLod2Mm": [
+      1118,
+      386,
+      534
+    ],
+    "sheet": "reports/views/ya_ko24mp22_3.jpg",
+    "note": "3種の斜め矢印を確認。角度は写真近似。後面資料が不足。"
+  },
+  "ho_kot14t11c4j8": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ho_sho/ho_kot14t11c4j8.htm",
+    "observationsPx": {
+      "width": 199,
+      "height": 387,
+      "lens": 138
+    },
+    "estimatedMm": {
+      "width": 352,
+      "height": 685,
+      "depth": 133,
+      "lens": 246,
+      "pitch": 322,
+      "hoodLength": 58,
+      "corner": 34
+    },
+    "aspectDeltaPercent": -0.1,
+    "lensHeightDeltaPercent": 0.7,
+    "meshLod2Mm": [
+      352,
+      685,
+      222
+    ],
+    "sheet": "reports/views/ho_kot14t11c4j8.jpg",
+    "note": "上下8目盛を確認。面拡散の輪郭と止め部を要確認。"
+  },
+  "ho_kot14t22k3j8": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ho_sho/ho_kot14t22k3j8.htm",
+    "observationsPx": {
+      "width": 213,
+      "height": 412,
+      "lens": 147
+    },
+    "estimatedMm": {
+      "width": 363,
+      "height": 701,
+      "depth": 130,
+      "lens": 250,
+      "pitch": 331,
+      "hoodLength": 135,
+      "corner": 70
+    },
+    "aspectDeltaPercent": 0.2,
+    "lensHeightDeltaPercent": 0,
+    "meshLod2Mm": [
+      363,
+      701,
+      296
+    ],
+    "sheet": "reports/views/ho_kot14t22k3j8.jpg",
+    "note": "上下8目盛を4点の素子群で生成。素子ピッチと人物輪郭は暫定。"
+  },
+  "ho_nst14_1346a1": {
+    "source": "https://sig-nal-z.com/sig_cole/nsi_ho_sho/ho_nst14_1346a1.htm",
+    "observationsPx": {
+      "width": 205,
+      "height": 404,
+      "lens": 145
+    },
+    "estimatedMm": {
+      "width": 360,
+      "height": 708,
+      "depth": 133,
+      "lens": 250,
+      "pitch": 342,
+      "hoodLength": 75,
+      "corner": 66
+    },
+    "aspectDeltaPercent": 0.2,
+    "lensHeightDeltaPercent": -1.6,
+    "meshLod2Mm": [
+      360,
+      708,
+      244
+    ],
+    "sheet": "reports/views/ho_nst14_1346a1.jpg",
+    "note": "素子の人物表示を確認。停止人物の非点灯時の明るさに差がある。"
+  },
+  "ho_nst141343": {
+    "source": "https://sig-nal-z.com/sig_cole/nsi_ho_sho/ho_nst141343.htm",
+    "observationsPx": {
+      "width": 68,
+      "height": 135,
+      "lens": 47
+    },
+    "estimatedMm": {
+      "width": 365,
+      "height": 722,
+      "depth": 75,
+      "lens": 250,
+      "pitch": 338,
+      "hoodLength": 70,
+      "corner": 5
+    },
+    "aspectDeltaPercent": 0.4,
+    "lensHeightDeltaPercent": -0.5,
+    "meshLod2Mm": [
+      365,
+      722,
+      176
+    ],
+    "sheet": "reports/views/ho_nst141343.jpg",
+    "note": "角張った試作板の薄さを確認。ねじの本数と人物は再確認が必要。"
+  },
+  "ho_ko0d20": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_ho_sho/ho_ko0d20.htm",
+    "observationsPx": {
+      "width": 69,
+      "height": 136,
+      "lens": 50
+    },
+    "estimatedMm": {
+      "width": 346,
+      "height": 679,
+      "depth": 254,
+      "lens": 249,
+      "pitch": 312,
+      "hoodLength": 211,
+      "corner": 86
+    },
+    "aspectDeltaPercent": 0.4,
+    "lensHeightDeltaPercent": -0.3,
+    "meshLod2Mm": [
+      346,
+      679,
+      498
+    ],
+    "sheet": "reports/views/ho_ko0d20.jpg",
+    "note": "丸い後ろの山を確認。旧式人物とガラスの非点灯色に差がある。"
+  },
+  "ho_ky0s11": {
+    "source": "https://sig-nal-z.com/sig_cole/kyo_ho_sho/ho_ky0s11.htm",
+    "observationsPx": {
+      "width": 68,
+      "height": 133,
+      "lens": 50
+    },
+    "estimatedMm": {
+      "width": 341,
+      "height": 669,
+      "depth": 207,
+      "lens": 250,
+      "pitch": 300,
+      "hoodLength": 40,
+      "corner": 48
+    },
+    "aspectDeltaPercent": -0.3,
+    "lensHeightDeltaPercent": -0.6,
+    "meshLod2Mm": [
+      341,
+      669,
+      279
+    ],
+    "sheet": "reports/views/ho_ky0s11.jpg",
+    "note": "白い内面を確認。古い枠と側面ラッチ、色付き地の再現が不十分。"
+  },
+  "ho_nsu1320a": {
+    "source": "https://sig-nal-z.com/sig_cole/nsi_ho_sho/ho_nsu1320a.htm",
+    "observationsPx": {
+      "width": 70,
+      "height": 132,
+      "lens": 51
+    },
+    "estimatedMm": {
+      "width": 349,
+      "height": 655,
+      "depth": 216,
+      "lens": 250,
+      "pitch": 307,
+      "hoodLength": 178,
+      "corner": 51
+    },
+    "aspectDeltaPercent": 0.5,
+    "lensHeightDeltaPercent": -1.2,
+    "meshLod2Mm": [
+      349,
+      655,
+      427
+    ],
+    "sheet": "reports/views/ho_nsu1320a.jpg",
+    "note": "背面の六角形と短い角庇を確認。点灯の面拡散境界が暫定。"
+  },
+  "v_kot14mde2b": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_3v/v_kot14mde2b.htm",
+    "observationsPx": {
+      "width": 56,
+      "height": 166,
+      "lens": 44
+    },
+    "estimatedMm": {
+      "width": 382,
+      "height": 1135,
+      "depth": 201,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 376,
+      "corner": 95
+    },
+    "aspectDeltaPercent": -0.2,
+    "lensHeightDeltaPercent": -0.3,
+    "meshLod2Mm": [
+      382,
+      1135,
+      585
+    ],
+    "sheet": "reports/views/v_kot14mde2b.jpg",
+    "note": "上段長庇と側面穴を確認。後面の傾斜と金具を再確認。"
+  },
+  "v_sd0man1": {
+    "source": "https://sig-nal-z.com/sig_cole/sid_3v/v_sd0man1.htm",
+    "observationsPx": {
+      "width": 52,
+      "height": 164,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 380,
+      "height": 1210,
+      "depth": 208,
+      "lens": 300,
+      "pitch": 372,
+      "hoodLength": 401,
+      "corner": 135
+    },
+    "aspectDeltaPercent": -1,
+    "lensHeightDeltaPercent": -0.8,
+    "meshLod2Mm": [
+      380,
+      1203,
+      617
+    ],
+    "sheet": "reports/views/v_sd0man1.jpg",
+    "note": "端部の丸い分割箱を確認。背面のつながりと多眼光学系は近似。"
+  },
+  "v_sdumt2e2b": {
+    "source": "https://sig-nal-z.com/sig_cole/sid_3v/v_sdumt2e2b.htm",
+    "observationsPx": {
+      "width": 53,
+      "height": 161,
+      "lens": 42
+    },
+    "estimatedMm": {
+      "width": 379,
+      "height": 1165,
+      "depth": 175,
+      "lens": 300,
+      "pitch": 366,
+      "hoodLength": 339,
+      "corner": 41
+    },
+    "aspectDeltaPercent": -1.2,
+    "lensHeightDeltaPercent": -1.3,
+    "meshLod2Mm": [
+      379,
+      1165,
+      522
+    ],
+    "sheet": "reports/views/v_sdumt2e2b.jpg",
+    "note": "独立した三つの背面突出を確認。断面の斜面と留め具は暫定。"
+  },
+  "v_sdt14mhl1c2": {
+    "source": "https://sig-nal-z.com/sig_cole/sid_3v/v_sdt14mhl1c2.htm",
+    "observationsPx": {
+      "width": 57,
+      "height": 168,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 416,
+      "height": 1238,
+      "depth": 93,
+      "lens": 300,
+      "pitch": 376,
+      "hoodLength": 0,
+      "corner": 65
+    },
+    "aspectDeltaPercent": -1,
+    "lensHeightDeltaPercent": -0.7,
+    "meshLod2Mm": [
+      416,
+      1238,
+      111
+    ],
+    "sheet": "reports/views/v_sdt14mhl1c2.jpg",
+    "note": "フードレス縦型を確認。端面の曲線とレンズの微細な拡散模様は暫定。"
+  },
+  "h_se0mnss21": {
+    "source": "https://sig-nal-z.com/sig_cole/smd_h/h_se0mnss21.htm",
+    "observationsPx": {
+      "width": 184,
+      "height": 68,
+      "lens": 48
+    },
+    "estimatedMm": {
+      "width": 1160,
+      "height": 423,
+      "depth": 184,
+      "lens": 300,
+      "pitch": 381,
+      "hoodLength": 365,
+      "corner": 172
+    },
+    "aspectDeltaPercent": 1.3,
+    "lensHeightDeltaPercent": 0.5,
+    "meshLod2Mm": [
+      1160,
+      423,
+      580
+    ],
+    "sheet": "reports/views/h_se0mnss21.jpg",
+    "note": "別付けの補助灯は除外。丸みと下面の留具を再確認。"
+  },
+  "h_nwt14sns1191": {
+    "source": "https://sig-nal-z.com/sig_cole/new_h/h_nwt14sns1191.htm",
+    "observationsPx": {
+      "width": 186,
+      "height": 65,
+      "lens": 48
+    },
+    "estimatedMm": {
+      "width": 971,
+      "height": 337,
+      "depth": 86,
+      "lens": 250,
+      "pitch": 286,
+      "hoodLength": 0,
+      "corner": 74
+    },
+    "aspectDeltaPercent": 0.7,
+    "lensHeightDeltaPercent": 0.5,
+    "meshLod2Mm": [
+      971,
+      337,
+      114
+    ],
+    "sheet": "reports/views/h_nwt14sns1191.jpg",
+    "note": "銘板を優先。関西シグナルのED1191Aと扉の端、後面、窓、素子配列が一致。銘板文字の再現は保留。"
+  },
+  "h_om0sp10": {
+    "source": "https://sig-nal-z.com/sig_cole/omr_h/h_om0sp10.htm",
+    "observationsPx": {
+      "width": 181,
+      "height": 60,
+      "lens": 45
+    },
+    "estimatedMm": {
+      "width": 1010,
+      "height": 345,
+      "depth": 144,
+      "lens": 250,
+      "pitch": 313,
+      "hoodLength": 361,
+      "corner": 144
+    },
+    "aspectDeltaPercent": -3,
+    "lensHeightDeltaPercent": -3.4,
+    "meshLod2Mm": [
+      1010,
+      345,
+      536
+    ],
+    "sheet": "reports/views/h_om0sp10.jpg",
+    "note": "下スリットと全周庇を確認。内側の劣化色は未反映。"
+  },
+  "h_rk0sk10": {
+    "source": "https://sig-nal-z.com/sig_cole/rik_h/h_rk0sk10.htm",
+    "observationsPx": {
+      "width": 155,
+      "height": 52,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 957,
+      "height": 322,
+      "depth": 161,
+      "lens": 250,
+      "pitch": 310,
+      "hoodLength": 358,
+      "corner": 6
+    },
+    "aspectDeltaPercent": -0.3,
+    "lensHeightDeltaPercent": -1.5,
+    "meshLod2Mm": [
+      957,
+      322,
+      550
+    ],
+    "sheet": "reports/views/h_rk0sk10.jpg",
+    "note": "三角レンズを近似。初期角形の背面の凹凸に差がある。"
+  },
+  "h_skumnstk1": {
+    "source": "https://sig-nal-z.com/sig_cole/sko_h/h_skumnstk1.htm",
+    "observationsPx": {
+      "width": 177,
+      "height": 60,
+      "lens": 48
+    },
+    "estimatedMm": {
+      "width": 1100,
+      "height": 371,
+      "depth": 104,
+      "lens": 300,
+      "pitch": 336,
+      "hoodLength": 172,
+      "corner": 35
+    },
+    "aspectDeltaPercent": 0.5,
+    "lensHeightDeltaPercent": 1.1,
+    "meshLod2Mm": [
+      1097,
+      371,
+      284
+    ],
+    "sheet": "reports/views/h_skumnstk1.jpg",
+    "note": "日本信号製の三室と斜めの外隅。側面の厚み、端板の角度は近似。"
+  },
+  "h_kgt14sns1191": {
+    "source": "https://sig-nal-z.com/sig_cole/sko_h/h_kgt14sns1191.htm",
+    "observationsPx": {
+      "width": 177,
+      "height": 61,
+      "lens": 45
+    },
+    "estimatedMm": {
+      "width": 971,
+      "height": 337,
+      "depth": 86,
+      "lens": 250,
+      "pitch": 286,
+      "hoodLength": 0,
+      "corner": 74
+    },
+    "aspectDeltaPercent": -0.7,
+    "lensHeightDeltaPercent": 0.6,
+    "meshLod2Mm": [
+      971,
+      337,
+      114
+    ],
+    "sheet": "reports/views/h_kgt14sns1191.jpg",
+    "note": "名古屋銘板のED1191Aと同系の日本信号製。配線位置と銘板は未確定。"
+  },
+  "h_kgt14sns1221": {
+    "source": "https://sig-nal-z.com/sig_cole/sko_h/h_kgt14sns1221.htm",
+    "observationsPx": {
+      "width": 178,
+      "height": 62,
+      "lens": 46
+    },
+    "estimatedMm": {
+      "width": 972,
+      "height": 337,
+      "depth": 55,
+      "lens": 250,
+      "pitch": 291,
+      "hoodLength": 0,
+      "corner": 68
+    },
+    "aspectDeltaPercent": 0.5,
+    "lensHeightDeltaPercent": 0,
+    "meshLod2Mm": [
+      972,
+      337,
+      75
+    ],
+    "sheet": "reports/views/h_kgt14sns1221.jpg",
+    "note": "薄い側板、黒い縁を確認。ヒンジ位置は要再確認。"
+  },
+  "n_nw0spvx4_2": {
+    "source": "https://sig-nal-z.com/sig_cole/new_h/n_nw0spvx4_2.htm",
+    "observationsPx": {
+      "width": 190,
+      "height": 91,
+      "lens": 44
+    },
+    "estimatedMm": {
+      "width": 1070,
+      "height": 530,
+      "depth": 1070,
+      "lens": 250,
+      "pitch": 335,
+      "hoodLength": 309,
+      "corner": 11
+    },
+    "aspectDeltaPercent": -3.3,
+    "lensHeightDeltaPercent": -2.4,
+    "meshLod2Mm": [
+      1731,
+      533,
+      1731
+    ],
+    "sheet": "reports/views/n_nw0spvx4_2.jpg",
+    "note": "四方向の灯器と下面の角穴を確認。歩行者窓の傾斜、高さ、支持部に差が残る。"
+  },
+  "3v_ns23mdzde1b": {
+    "source": "https://sig-nal-z.com/sig_cole/nsig_3v/3v_ns23mdzde1b.htm",
+    "observationsPx": {
+      "width": 51,
+      "height": 158,
+      "lens": 40
+    },
+    "estimatedMm": {
+      "width": 386,
+      "height": 1192,
+      "depth": 224,
+      "lens": 300,
+      "pitch": 358,
+      "hoodLength": 384,
+      "corner": 175
+    },
+    "aspectDeltaPercent": 0.3,
+    "lensHeightDeltaPercent": -0.6,
+    "meshLod2Mm": [
+      386,
+      1192,
+      616
+    ],
+    "sheet": "reports/views/3v_ns23mdzde1b.jpg",
+    "note": "札幌の信号電材製一体胴。交通システム電機銘板と四面を対照。背面支持金具は別部品。"
+  },
+  "v_rk23mdzde1b": {
+    "source": "https://sig-nal-z.com/sig_cole/ireg_3v/v_rk23mdzde1b.htm",
+    "observationsPx": {
+      "width": 53,
+      "height": 160,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 386,
+      "height": 1192,
+      "depth": 224,
+      "lens": 300,
+      "pitch": 358,
+      "hoodLength": 384,
+      "corner": 175
+    },
+    "aspectDeltaPercent": -2.2,
+    "lensHeightDeltaPercent": -1.8,
+    "meshLod2Mm": [
+      386,
+      1192,
+      616
+    ],
+    "sheet": "reports/views/v_rk23mdzde1b.jpg",
+    "note": "札幌の同一系列胴。型式と年は本文の値で、写真の銘板は読めない。"
+  },
+  "v_ksgt14ns1191b": {
+    "source": "https://sig-nal-z.com/sig_cole/ireg_3v/v_ksgt14ns1191b.htm",
+    "observationsPx": {
+      "width": 59,
+      "height": 162,
+      "lens": 42
+    },
+    "estimatedMm": {
+      "width": 349,
+      "height": 971,
+      "depth": 89,
+      "lens": 250,
+      "pitch": 303,
+      "hoodLength": 0,
+      "corner": 68
+    },
+    "aspectDeltaPercent": -1.3,
+    "lensHeightDeltaPercent": -0.7,
+    "meshLod2Mm": [
+      349,
+      971,
+      116
+    ],
+    "sheet": "reports/views/v_ksgt14ns1191b.jpg",
+    "note": "銘板と詳細の形式・年に相違。横リブを確認したが対応関係に追加資料が必要。"
+  },
+  "v_ksgt14ns1221a": {
+    "source": "https://sig-nal-z.com/sig_cole/ireg_3v/v_ksgt14ns1221a.htm",
+    "observationsPx": {
+      "width": 57,
+      "height": 160,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 350,
+      "height": 978,
+      "depth": 58,
+      "lens": 250,
+      "pitch": 305,
+      "hoodLength": 0,
+      "corner": 69
+    },
+    "aspectDeltaPercent": 0.5,
+    "lensHeightDeltaPercent": -0.2,
+    "meshLod2Mm": [
+      350,
+      978,
+      85
+    ],
+    "sheet": "reports/views/v_ksgt14ns1221a.jpg",
+    "note": "薄い一枚の背面と立ち上がる円縁を確認。見出しに別世代名が混在。"
+  },
+  "v_newt14sns1191b": {
+    "source": "https://sig-nal-z.com/sig_cole/ireg_3v/v_newt14sns1191b.htm",
+    "observationsPx": {
+      "width": 57,
+      "height": 159,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 349,
+      "height": 971,
+      "depth": 89,
+      "lens": 250,
+      "pitch": 303,
+      "hoodLength": 0,
+      "corner": 68
+    },
+    "aspectDeltaPercent": 0.3,
+    "lensHeightDeltaPercent": -0.2,
+    "meshLod2Mm": [
+      349,
+      971,
+      116
+    ],
+    "sheet": "reports/views/v_newt14sns1191b.jpg",
+    "note": "形式の末尾と一覧に相違あり。五本の補強リブと光学配列を要確認。"
+  },
+  "h_ko24msp21": {
+    "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko24msp21.htm",
+    "observationsPx": {
+      "width": 182,
+      "height": 61,
+      "lens": 40
+    },
+    "estimatedMm": {
+      "width": 1117,
+      "height": 374,
+      "depth": 173,
+      "lens": 250,
+      "pitch": 345,
+      "hoodLength": 342,
+      "corner": 167
+    },
+    "aspectDeltaPercent": 0.1,
+    "lensHeightDeltaPercent": 1.9,
+    "meshLod2Mm": [
+      1117,
+      374,
+      546
+    ],
+    "sheet": "reports/views/h_ko24msp21.jpg",
+    "note": "異径の窓を確認。赤のドットと青黄の格子の違いを近似。"
+  },
+  "h_ns0msp1e": {
+    "source": "https://sig-nal-z.com/sig_cole/nsig_h/h_ns0msp1e.htm",
+    "observationsPx": {
+      "width": 186,
+      "height": 62,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 1118,
+      "height": 378,
+      "depth": 155,
+      "lens": 250,
+      "pitch": 347,
+      "hoodLength": 311,
+      "corner": 169
+    },
+    "aspectDeltaPercent": -1.4,
+    "lensHeightDeltaPercent": 0,
+    "meshLod2Mm": [
+      1118,
+      378,
+      497
+    ],
+    "sheet": "reports/views/h_ns0msp1e.jpg",
+    "note": "三協製の異径筐体。蛇の目光学系の表面は推定。"
+  },
+  "h_om0msp11": {
+    "source": "https://sig-nal-z.com/sig_cole/omr_h/h_om0msp11.htm",
+    "observationsPx": {
+      "width": 185,
+      "height": 62,
+      "lens": 41
+    },
+    "estimatedMm": {
+      "width": 1118,
+      "height": 378,
+      "depth": 155,
+      "lens": 250,
+      "pitch": 347,
+      "hoodLength": 337,
+      "corner": 169
+    },
+    "aspectDeltaPercent": -0.9,
+    "lensHeightDeltaPercent": 0,
+    "meshLod2Mm": [
+      1118,
+      378,
+      523
+    ],
+    "sheet": "reports/views/h_om0msp11.jpg",
+    "note": "三協製の異径筐体。下面の金具と網目の凹凸は近似。"
+  }
+}

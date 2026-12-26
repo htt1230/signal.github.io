@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信号機ライブラリ | SIGNAL ATLAS</title>
+<link rel="stylesheet" href="./src/viewer/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark"><i></i><i></i><i></i></span>信号機ライブラリ</div>
+  <span class="wordmark">SIGNAL ATLAS <b>/</b> JP</span>
+  <button id="compare" class="outline"><i data-icon="compare"></i>比較<span id="count"></span></button>
+  <button id="export" class="primary"><i data-icon="save"></i>GLB出力</button>
+</header>
+<main>
+  <aside id="library">
+    <div class="searchbox">
+      <div class="labelrow"><h2>カタログ</h2><span id="total"></span></div>
+      <div class="line"><label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="型式・メーカーを検索" aria-label="型式・メーカーを検索"></label>
+      <button id="filters" class="square outline" title="絞り込み"><i data-icon="filter"></i></button></div>
+      <div id="more" hidden></div>
+      <div class="tabs" id="tabs"></div>
+    </div>
+    <div id="results" tabindex="0"></div>
+  </aside>
+  <section id="stage" aria-label="3Dビューア">
+    <div id="canvas"></div>
+    <div class="hud"><div><div id="maker"></div><h1 id="model"></h1><div id="family"></div></div>
+    <div class="options"><button class="float" id="envButton"><i data-icon="sun"></i><span>昼間</span><i data-icon="down"></i></button>
+    <div id="environment" class="popover" hidden>
+      <label>天候<select id="weather"><option>昼間</option><option>夕方</option><option>夜間</option><option>曇天</option><option>雨天</option><option>冬季</option></select></label>
+      <label>日付<input type="date" id="date"></label><label>時刻<input type="time" id="time" value="12:00"></label>
+      <label>方位<input id="direction" type="range" min="-180" max="180" value="-42"></label>
+      <label>背景色<input id="background" type="color" value="#e7ecef"></label>
+      <label>表面<select id="finish"><option value="standard">標準</option><option value="new">新品</option><option value="aged">経年劣化</option><option value="dirt">汚れ</option><option value="fade">色あせ</option><option value="snow">着雪</option></select></label>
+      <button class="outline" id="resetEnv">初期設定に戻す</button>
+    </div></div></div>
+    <div id="slots"></div>
+    <div id="empty" hidden></div>
+    <div class="toolwrap">
+      <div class="tools">
+        <select id="angle" title="視点" aria-label="視点"><option>斜め前</option><option>正面</option><option>左側面</option><option>右側面</option><option>背面</option><option>上面</option><option>下面</option><option>斜め後</option></select>
+        <button id="reset" title="視点を戻す"><i data-icon="focus"></i></button>
+        <button id="spin" title="自動回転"><i data-icon="spin"></i></button>
+        <button id="wire" title="ワイヤーフレーム"><i data-icon="cube"></i></button>
+        <button id="measure" title="寸法"><i data-icon="ruler"></i></button>
+        <button id="actual" title="実寸比率で比較" hidden>実寸比</button>
+        <button id="expand" title="全画面"><i data-icon="expand"></i></button>
+      </div>
+      <small>ドラッグで回転　・　ホイールで拡大縮小　・　右ドラッグで移動</small>
+    </div>
+    <span id="hint" role="status" hidden></span>
+  </section>
+  <aside id="inspector">
+    <section><div class="labelrow"><h2>点灯状態</h2><button id="lensInspect" class="outline lens-tool" disabled>レンズを拡大比較</button></div><div id="lights"></div><button class="outline" id="compareResponse">電球式とLED式の点滅を比較</button></section>
+    <section><h2>灯器情報</h2><dl id="details"></dl></section>
+    <section><div class="labelrow"><h2>3Dモデル</h2><select id="lod" aria-label="詳細度"><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option></select></div><dl id="stats"></dl></section>
+    <section id="survey"></section>
+  </aside>
+</main>
+<nav id="mobile"><button data-tab="catalog">カタログ</button><button data-tab="viewer" class="active">3Dビュー</button><button data-tab="info">詳細・点灯</button></nav>
+<script type="module" src="./src/viewer/main.js"></script>
+</body></html>

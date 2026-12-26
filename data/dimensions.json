@@ -1,0 +1,870 @@
+{
+  "v_ky23mlae1": {
+    "mm": {
+      "width": 403,
+      "height": 1190,
+      "depth": 212,
+      "lens": 300,
+      "pitch": 370,
+      "hoodLength": 360,
+      "corner": 49
+    },
+    "reference": "正面 幅165 高さ487 径約122 px。側面 厚さ約42 pxを別画像で読取。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_kot14sutk55": {
+    "mm": {
+      "width": 987,
+      "height": 332,
+      "depth": 54,
+      "lens": 250,
+      "pitch": 325,
+      "hoodLength": 0,
+      "corner": 48
+    },
+    "reference": "正面 幅204 高さ70 径52 px。下面の厚み約12 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_kyt14mspk32_3": {
+    "mm": {
+      "width": 1140,
+      "height": 375,
+      "depth": 92,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 318,
+      "corner": 84
+    },
+    "reference": "正面 幅211 高さ69 径56 px。下面 幅213 庇の出約61 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ho_ky30la11": {
+    "mm": {
+      "width": 345,
+      "height": 658,
+      "depth": 211,
+      "lens": 250,
+      "pitch": 312,
+      "hoodLength": 188,
+      "corner": 46
+    },
+    "reference": "正面 幅82 高さ155 開口約59 px。側面 厚さ約48 庇約41 px。絶対値は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "v_kyumac1": {
+    "mm": {
+      "width": 402,
+      "height": 1200,
+      "depth": 184,
+      "lens": 300,
+      "pitch": 369,
+      "hoodLength": 350,
+      "corner": 52
+    },
+    "reference": "正面 幅168 高さ500 径約124 px。側面は別画像で厚さ約32 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyumatk1": {
+    "mm": {
+      "width": 360,
+      "height": 1065,
+      "depth": 107,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 355,
+      "corner": 15
+    },
+    "reference": "正面 幅64 高さ188 径約53 px。側面 厚み約20 庇約63 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyt14mspk2": {
+    "mm": {
+      "width": 380,
+      "height": 1135,
+      "depth": 90,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 276,
+      "corner": 74
+    },
+    "reference": "正面 幅59 高さ178 径約47 px。下面 厚み約14 庇約43 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyt14mssk2": {
+    "mm": {
+      "width": 355,
+      "height": 1054,
+      "depth": 85,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 136,
+      "corner": 13
+    },
+    "reference": "正面 幅54 高さ165 径約47 px。側面 庇約21 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kot14mutk32": {
+    "mm": {
+      "width": 403,
+      "height": 1152,
+      "depth": 52,
+      "lens": 300,
+      "pitch": 353,
+      "hoodLength": 0,
+      "corner": 69
+    },
+    "reference": "正面 幅60 高さ168 径44 px。側面 厚み約8 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_sdt14mhl1c2": {
+    "mm": {
+      "width": 1240,
+      "height": 421,
+      "depth": 105,
+      "lens": 300,
+      "pitch": 380,
+      "hoodLength": 0,
+      "corner": 52
+    },
+    "reference": "正面 幅190 高さ64 径46 px。下面の厚み約16 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_nst14s1189": {
+    "mm": {
+      "width": 1090,
+      "height": 320,
+      "depth": 52,
+      "lens": 250,
+      "pitch": 301,
+      "hoodLength": 228,
+      "corner": 8
+    },
+    "reference": "正面 幅185 高さ54 径42 px。下面 幅150 厚み約7 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_ko0sscl": {
+    "mm": {
+      "width": 273,
+      "height": 746,
+      "depth": 149,
+      "lens": 200,
+      "pitch": 239,
+      "hoodLength": 210,
+      "corner": 64
+    },
+    "reference": "正面 幅51 高さ141 径38 px。側面 厚み約29 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_ks23mla1": {
+    "mm": {
+      "width": 1103,
+      "height": 381,
+      "depth": 196,
+      "lens": 300,
+      "pitch": 349,
+      "hoodLength": 356,
+      "corner": 59
+    },
+    "reference": "正面 幅187 高さ64 径51 px。下面 厚み約33 庇約60 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_ko0sk10": {
+    "mm": {
+      "width": 955,
+      "height": 330,
+      "depth": 155,
+      "lens": 250,
+      "pitch": 310,
+      "hoodLength": 374,
+      "corner": 9
+    },
+    "reference": "正面 幅151 高さ52 径約40 px。下面 幅157 庇長約61 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_ko24mp2z": {
+    "mm": {
+      "width": 1130,
+      "height": 384,
+      "depth": 178,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 348,
+      "corner": 165
+    },
+    "reference": "正面 幅170 高さ57 径45 px。下面 幅182 庇長約55 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_nsum1133a": {
+    "mm": {
+      "width": 1060,
+      "height": 355,
+      "depth": 82,
+      "lens": 300,
+      "pitch": 332,
+      "hoodLength": 114,
+      "corner": 40
+    },
+    "reference": "正面 幅183 高さ61 径約52 px。下面 幅179 庇長約19 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_nst14m1176g": {
+    "mm": {
+      "width": 1070,
+      "height": 388,
+      "depth": 118,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 145,
+      "corner": 33
+    },
+    "reference": "正面 幅168 高さ61 径約47 px。下面 幅167 奥行約18 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_mt0mf10": {
+    "mm": {
+      "width": 1110,
+      "height": 403,
+      "depth": 202,
+      "lens": 300,
+      "pitch": 351,
+      "hoodLength": 399,
+      "corner": 185
+    },
+    "reference": "正面 幅170 高さ61 径約46 px。下面 幅182 庇長約66 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_sb0mp11": {
+    "mm": {
+      "width": 1100,
+      "height": 373,
+      "depth": 146,
+      "lens": 300,
+      "pitch": 336,
+      "hoodLength": 317,
+      "corner": 172
+    },
+    "reference": "正面 幅180 高さ60 径約49 px。下面 幅182 庇長約52 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_swumak1": {
+    "mm": {
+      "width": 1175,
+      "height": 374,
+      "depth": 189,
+      "lens": 300,
+      "pitch": 362,
+      "hoodLength": 318,
+      "corner": 38
+    },
+    "reference": "正面 幅178 高さ56 径約45 px。下面 幅172 庇長約46 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_ky23mkode1b": {
+    "mm": {
+      "width": 369,
+      "height": 1110,
+      "depth": 197,
+      "lens": 300,
+      "pitch": 347,
+      "hoodLength": 370,
+      "corner": 72
+    },
+    "reference": "正面 幅53 高さ156 径約42 px。上段庇は側面で約52 px、中下段は約39 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyumkode2b": {
+    "mm": {
+      "width": 373,
+      "height": 1110,
+      "depth": 207,
+      "lens": 300,
+      "pitch": 345,
+      "hoodLength": 360,
+      "corner": 76
+    },
+    "reference": "正面 幅51 高さ153 径約41 px。上段約51 px、中下段約39 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_ky23mla1": {
+    "mm": {
+      "width": 402,
+      "height": 1190,
+      "depth": 211,
+      "lens": 300,
+      "pitch": 365,
+      "hoodLength": 356,
+      "corner": 42
+    },
+    "reference": "正面 幅167 高さ495 径約123 px。側面は別画像で厚さ約28 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyt14mssk3": {
+    "mm": {
+      "width": 367,
+      "height": 1069,
+      "depth": 83,
+      "lens": 300,
+      "pitch": 355,
+      "hoodLength": 323,
+      "corner": 18
+    },
+    "reference": "正面 幅53 高さ154 径約43 px。側面 庇長約47 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyk22sssk4": {
+    "mm": {
+      "width": 304,
+      "height": 907,
+      "depth": 77,
+      "lens": 250,
+      "pitch": 301,
+      "hoodLength": 191,
+      "corner": 13
+    },
+    "reference": "正面 幅51 高さ147 径約41 px。側面 庇長約30 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kyt14mspk3": {
+    "mm": {
+      "width": 381,
+      "height": 1130,
+      "depth": 91,
+      "lens": 300,
+      "pitch": 350,
+      "hoodLength": 351,
+      "corner": 74
+    },
+    "reference": "正面 幅51 高さ149 径約40 px。庇は側面で約46 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_kot14sutk44": {
+    "mm": {
+      "width": 336,
+      "height": 968,
+      "depth": 55,
+      "lens": 250,
+      "pitch": 318,
+      "hoodLength": 0,
+      "corner": 48
+    },
+    "reference": "正面 幅172 高さ493 径約127 px。斜め側面で厚さ約9 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_kot14sutc22_1": {
+    "mm": {
+      "width": 315,
+      "height": 338,
+      "depth": 51,
+      "lens": 250,
+      "pitch": null,
+      "hoodLength": 0,
+      "corner": 51
+    },
+    "reference": "正面 幅135 高さ145 径約108 px。傾斜した側板で約22 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_kyt14mspk32_1": {
+    "mm": {
+      "width": 356,
+      "height": 393,
+      "depth": 95,
+      "lens": 300,
+      "pitch": null,
+      "hoodLength": 310,
+      "corner": 32
+    },
+    "reference": "正面 幅130 高さ144 径約110 px。側面 庇の出約110 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_seumtk2_1": {
+    "mm": {
+      "width": 362,
+      "height": 372,
+      "depth": 93,
+      "lens": 300,
+      "pitch": null,
+      "hoodLength": 312,
+      "corner": 51
+    },
+    "reference": "正面 幅130 高さ129 径約105 px。側面 庇約103 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_seumtk2_2": {
+    "mm": {
+      "width": 714,
+      "height": 371,
+      "depth": 94,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 310,
+      "corner": 49
+    },
+    "reference": "正面 幅105 高さ54 径約44 px。下面に二分割の境界。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_seumtk2_3": {
+    "mm": {
+      "width": 1078,
+      "height": 373,
+      "depth": 94,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 315,
+      "corner": 51
+    },
+    "reference": "正面 幅164 高さ56 径約45 px。下面奥行約15 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_ko0sk10_1": {
+    "mm": {
+      "width": 323,
+      "height": 331,
+      "depth": 175,
+      "lens": 250,
+      "pitch": null,
+      "hoodLength": 328,
+      "corner": 7
+    },
+    "reference": "正面 幅132 高さ136 径約102 px。側面 長さ約105 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_ko23mk31_1": {
+    "mm": {
+      "width": 347,
+      "height": 365,
+      "depth": 193,
+      "lens": 300,
+      "pitch": null,
+      "hoodLength": 323,
+      "corner": 6
+    },
+    "reference": "正面 幅142 高さ148 径約122 px。側面 長さ約104 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ya_ko24mp22_3": {
+    "mm": {
+      "width": 1118,
+      "height": 386,
+      "depth": 183,
+      "lens": 300,
+      "pitch": 347,
+      "hoodLength": 320,
+      "corner": 173
+    },
+    "reference": "正面 幅179 高さ61 径約48 px。斜め矢印の角度は写真推定。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "ho_kot14t11c4j8": {
+    "mm": {
+      "width": 352,
+      "height": 685,
+      "depth": 133,
+      "lens": 246,
+      "pitch": 322,
+      "hoodLength": 58,
+      "corner": 34
+    },
+    "reference": "正面 幅199 高さ387 開口約138 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "ho_kot14t22k3j8": {
+    "mm": {
+      "width": 363,
+      "height": 701,
+      "depth": 130,
+      "lens": 250,
+      "pitch": 331,
+      "hoodLength": 135,
+      "corner": 70
+    },
+    "reference": "正面 幅213 高さ412 開口約147 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "ho_nst14_1346a1": {
+    "mm": {
+      "width": 360,
+      "height": 708,
+      "depth": 133,
+      "lens": 250,
+      "pitch": 342,
+      "hoodLength": 75,
+      "corner": 66
+    },
+    "reference": "正面 幅205 高さ404 開口約145 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "ho_nst141343": {
+    "mm": {
+      "width": 365,
+      "height": 722,
+      "depth": 75,
+      "lens": 250,
+      "pitch": 338,
+      "hoodLength": 70,
+      "corner": 5
+    },
+    "reference": "正面 幅68 高さ135 開口約47 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "ho_ko0d20": {
+    "mm": {
+      "width": 346,
+      "height": 679,
+      "depth": 254,
+      "lens": 249,
+      "pitch": 312,
+      "hoodLength": 211,
+      "corner": 86
+    },
+    "reference": "正面 幅69 高さ136 開口約50 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "ho_ky0s11": {
+    "mm": {
+      "width": 341,
+      "height": 669,
+      "depth": 207,
+      "lens": 250,
+      "pitch": 300,
+      "hoodLength": 40,
+      "corner": 48
+    },
+    "reference": "正面 幅68 高さ133 開口約50 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "ho_nsu1320a": {
+    "mm": {
+      "width": 349,
+      "height": 655,
+      "depth": 216,
+      "lens": 250,
+      "pitch": 307,
+      "hoodLength": 178,
+      "corner": 51
+    },
+    "reference": "正面 幅70 高さ132 開口約51 px。絶対寸法は暫定。",
+    "method": "画像推定",
+    "lens": "地図側の既存形状と写真比率から仮置き"
+  },
+  "v_kot14mde2b": {
+    "mm": {
+      "width": 382,
+      "height": 1135,
+      "depth": 201,
+      "lens": 300,
+      "pitch": 352,
+      "hoodLength": 376,
+      "corner": 95
+    },
+    "reference": "正面 幅56 高さ166 径約44 px。上段側面約55 px、中下段約44 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_sd0man1": {
+    "mm": {
+      "width": 380,
+      "height": 1210,
+      "depth": 208,
+      "lens": 300,
+      "pitch": 372,
+      "hoodLength": 401,
+      "corner": 135
+    },
+    "reference": "正面 幅52 高さ164 径約41 px。上段側面で約58 px、中下段約43 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_sdumt2e2b": {
+    "mm": {
+      "width": 379,
+      "height": 1165,
+      "depth": 175,
+      "lens": 300,
+      "pitch": 366,
+      "hoodLength": 339,
+      "corner": 41
+    },
+    "reference": "正面 幅53 高さ161 径約42 px。側面の突出部を含む厚さ約25 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_sdt14mhl1c2": {
+    "mm": {
+      "width": 416,
+      "height": 1238,
+      "depth": 93,
+      "lens": 300,
+      "pitch": 376,
+      "hoodLength": 0,
+      "corner": 65
+    },
+    "reference": "正面 幅57 高さ168 径約41 px。斜め側面 厚さ約13 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_se0mnss21": {
+    "mm": {
+      "width": 1160,
+      "height": 423,
+      "depth": 184,
+      "lens": 300,
+      "pitch": 381,
+      "hoodLength": 365,
+      "corner": 172
+    },
+    "reference": "正面 幅184 高さ68 径約48 px。下面から幅と庇長を確認。付加灯は別物として除外。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_nwt14sns1191": {
+    "mm": {
+      "width": 971,
+      "height": 337,
+      "depth": 86,
+      "lens": 250,
+      "pitch": 286,
+      "hoodLength": 0,
+      "corner": 74
+    },
+    "reference": "正面 幅186 高さ65 径約48 px。側板約17 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_om0sp10": {
+    "mm": {
+      "width": 1010,
+      "height": 345,
+      "depth": 144,
+      "lens": 250,
+      "pitch": 313,
+      "hoodLength": 361,
+      "corner": 144
+    },
+    "reference": "正面 幅181 高さ60 径約45 px。下面で約65 pxの庇。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_rk0sk10": {
+    "mm": {
+      "width": 957,
+      "height": 322,
+      "depth": 161,
+      "lens": 250,
+      "pitch": 310,
+      "hoodLength": 358,
+      "corner": 6
+    },
+    "reference": "正面 幅155 高さ52 径約41 px。庇は下面で約59 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_skumnstk1": {
+    "mm": {
+      "width": 1100,
+      "height": 371,
+      "depth": 104,
+      "lens": 300,
+      "pitch": 336,
+      "hoodLength": 172,
+      "corner": 35
+    },
+    "reference": "正面 幅177 高さ60 径約48 px。下面 厚さ約16 庇長約27 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_kgt14sns1191": {
+    "mm": {
+      "width": 971,
+      "height": 337,
+      "depth": 86,
+      "lens": 250,
+      "pitch": 286,
+      "hoodLength": 0,
+      "corner": 74
+    },
+    "reference": "正面 幅177 高さ61 径約45 px。同じED1191Aの銘板、外枠、側面、光学配列と背面を比較。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_kgt14sns1221": {
+    "mm": {
+      "width": 972,
+      "height": 337,
+      "depth": 55,
+      "lens": 250,
+      "pitch": 291,
+      "hoodLength": 0,
+      "corner": 68
+    },
+    "reference": "正面 幅178 高さ62 径約46 px。下面で約10 pxの厚み。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "n_nw0spvx4_2": {
+    "mm": {
+      "width": 1070,
+      "height": 530,
+      "depth": 1070,
+      "lens": 250,
+      "pitch": 335,
+      "hoodLength": 309,
+      "corner": 11
+    },
+    "reference": "正面 幅190 高さ91 径約44 px。下面で角穴の幅は外周の約半分。斜面角は暫定。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "3v_ns23mdzde1b": {
+    "mm": {
+      "width": 386,
+      "height": 1192,
+      "depth": 224,
+      "lens": 300,
+      "pitch": 358,
+      "hoodLength": 384,
+      "corner": 175
+    },
+    "reference": "正面 幅51 高さ158 径約40 px。側面で上段は約53 px、中下段約39 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_rk23mdzde1b": {
+    "mm": {
+      "width": 386,
+      "height": 1192,
+      "depth": 224,
+      "lens": 300,
+      "pitch": 358,
+      "hoodLength": 384,
+      "corner": 175
+    },
+    "reference": "正面 幅53 高さ160 径約41 px。同じ電材製一体型の形状を両個体の四面で比較。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_ksgt14ns1191b": {
+    "mm": {
+      "width": 349,
+      "height": 971,
+      "depth": 89,
+      "lens": 250,
+      "pitch": 303,
+      "hoodLength": 0,
+      "corner": 68
+    },
+    "reference": "正面 幅59 高さ162 径約42 px。側面は約15 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_ksgt14ns1221a": {
+    "mm": {
+      "width": 350,
+      "height": 978,
+      "depth": 58,
+      "lens": 250,
+      "pitch": 305,
+      "hoodLength": 0,
+      "corner": 69
+    },
+    "reference": "正面 幅57 高さ160 径約41 px。側板は約9 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "v_newt14sns1191b": {
+    "mm": {
+      "width": 349,
+      "height": 971,
+      "depth": 89,
+      "lens": 250,
+      "pitch": 303,
+      "hoodLength": 0,
+      "corner": 68
+    },
+    "reference": "正面 幅57 高さ159 径約41 px。側板と背面の横リブは同系の関西シグナル製と照合。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_ko24msp21": {
+    "mm": {
+      "width": 1117,
+      "height": 374,
+      "depth": 173,
+      "lens": 250,
+      "pitch": 345,
+      "hoodLength": 342,
+      "corner": 167
+    },
+    "reference": "正面 幅182 高さ61 青開口約40 px。赤は約49 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_ns0msp1e": {
+    "mm": {
+      "width": 1118,
+      "height": 378,
+      "depth": 155,
+      "lens": 250,
+      "pitch": 347,
+      "hoodLength": 311,
+      "corner": 169
+    },
+    "reference": "正面 幅186 高さ62 青開口約41 px。赤は約50 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  },
+  "h_om0msp11": {
+    "mm": {
+      "width": 1118,
+      "height": 378,
+      "depth": 155,
+      "lens": 250,
+      "pitch": 347,
+      "hoodLength": 337,
+      "corner": 169
+    },
+    "reference": "正面 幅185 高さ62 青開口約41 px。赤は約50 px。",
+    "method": "画像推定",
+    "lens": "図鑑記載の公称径"
+  }
+}

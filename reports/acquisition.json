@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-26T18:39:09.671Z",
+  "registered": 1717,
+  "html": 2079,
+  "top": true,
+  "photos": {
+    "total": 14214,
+    "complete": 14169,
+    "failed": 45,
+    "remaining": 0
+  },
+  "videos": {
+    "total": 789,
+    "complete": 104,
+    "failed": 2,
+    "remaining": 683
+  }
+}

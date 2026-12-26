@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>資料の保存状況｜信号機ライブラリ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f8;color:#182b39;font:14px/1.7 system-ui,"Yu Gothic",sans-serif}
+main{max-width:980px;margin:auto;padding:32px 22px}
+header,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid #d0dbe3;padding-bottom:18px;margin-bottom:32px}
+.logo{display:inline-flex;gap:9px;align-items:center;font-weight:700;color:#182b39}
+.logo i{display:inline-block;width:50px;height:28px;border-radius:9px;background:radial-gradient(circle at 11px 50%,#12c599 4px,transparent 5px),radial-gradient(circle at center,#ffb429 4px,transparent 5px),radial-gradient(circle at 39px 50%,#ff654f 4px,transparent 5px),#182b39}
+a{color:#006b5e;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(23px,4vw,31px);margin:0}h2{font-size:17px;margin:0}
+#stamp,p,small,summary{color:#596b7c}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 12px}
+article,section{background:white;border:1px solid #dce4ea;border-radius:13px;padding:20px}
+b{font-variant-numeric:tabular-nums}
+article strong{display:block;font-weight:500;font-size:16px;color:#536679}
+article b{color:#182b39;font-size:clamp(25px,4vw,34px);font-weight:650}
+.track{margin:14px 0 10px;height:8px;background:#e6ecf1;display:flex;border-radius:4px;overflow:hidden}
+.track i{background:#00a57f}.track em{background:#e18332}
+section{margin:24px 0 10px}
+p{margin:6px 0 16px}
+.row{display:grid;grid-template-columns:minmax(160px,1fr) 1.45fr;gap:15px;padding:14px 0;border-top:1px solid #e1e7eb;overflow-wrap:anywhere}
+small{display:block;font-size:13px}
+summary{cursor:pointer;padding:10px 0}
+#failure{color:#a34810}
+@media(max-width:690px){.grid,.row{grid-template-columns:1fr}.row{gap:4px}article{padding:14px}.track{margin:6px 0}}
+</style></head>
+<body><main>
+<header><a class="logo" href="../"><i></i>信号機ライブラリ</a><a href="../">3Dビューアを開く ↗</a></header>
+<div class="line"><h1>資料の保存状況</h1><span id="stamp"></span></div>
+<div class="grid" id="metrics" aria-live="polite"></div>
+<small>保存済みは緑、取得失敗はオレンジ、未取得・転送中はグレーです。30秒ごとに記録を確認します。</small>
+<p id="failure"></p>
+<section>
+<h2>個別ページの確認</h2><p id="summary"></p>
+<div id="issues"></div>
+<details><summary id="other"></summary><div id="lists"></div></details>
+</section>
+<p>原本は調査用フォルダーに保存しています。保存できた件数と、実物の形状を確認した件数は別に集計しています。個別の欠落情報は資料の照合を実行した時点の記録です。</p>
+<div class="line"><a href="acquisition.json">取得集計 JSON</a><a href="missing-sources.json">欠落一覧 JSON</a><a href="images.json">画像検査 JSON</a></div>
+</main><script type="module">
+const id=k=>document.getElementById(k)
+const element=(tag,text='',cls='')=>Object.assign(document.createElement(tag),{textContent:text,className:cls})
+const read=p=>fetch(p,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(p);return r.json()})
+const nums=n=>n.toLocaleString('ja-JP')
+function report(label,{total,complete,failed,remaining}){
+ const card=element('article'),big=element('strong'),bar=element('div','','track')
+ const good=element('i'),bad=element('em')
+ good.style.width=(100*complete/total)+'%'
+ bad.style.width=(100*failed/total)+'%'
+ bar.append(good,bad)
+ big.append(element('b',nums(complete)),' / '+nums(total))
+ card.append(element('h2',label),big,bar,element('small','取得失敗 '+nums(failed)+'　残り '+nums(remaining)))
+ return card
+}
+async function refresh(){
+ try{
+   const log=await read('acquisition.json')
+   const {registered,photos,videos}=log
+   id('stamp').textContent='最終集計　'+new Date(log.updated).toLocaleString('ja-JP')
+   id('metrics').replaceChildren(report('個別ページ',{total:1717,complete:registered,failed:0,remaining:1717-registered}),report('画像',photos),report('動画',videos))
+   const age=Date.now()-Date.parse(log.updated)
+   id('failure').textContent=(videos.remaining||photos.remaining)&&age>20*60*1000?'20分以上、保存件数の更新がありません。動画の転送状況とローカルの取得ログを確認してください。':''
+   const {coverage,gaps,nonDetail,navigation}=await read('missing-sources.json')
+   id('summary').textContent='全画像を保存した項目 '+nums(coverage.completePhotoSets)+'件　画像が一部欠けた項目 '+coverage.partialPhotoSets+'件　画像なし '+coverage.withoutPhotos+'件'
+   const rows=[]
+   for(const [key,gap] of Object.entries(gaps)){
+     const link=element('a',key+' ↗')
+     link.href='../#'+encodeURIComponent(key)
+     const row=element('div','','row'),list=element('div')
+     for(const f of gap.failed)list.append(element('div',f.url.split('/').pop()),element('small',f.note||f.reason))
+     row.append(link,list)
+     rows.push(row)
+   }
+   id('issues').replaceChildren(...rows)
+   id('other').textContent='一覧ページの欠落 '+navigation.length+'件と、一覧用の資料 '+nonDetail.length+'件'
+   id('lists').replaceChildren(...[...navigation,...nonDetail.map(f=>f.url)].map(x=>element('small',x)))
+ }catch(e){id('failure').textContent='記録を読み込めませんでした。ローカルサーバーの起動状態をご確認ください。'}
+}
+refresh()
+setInterval(refresh,30000)
+</script></body></html>

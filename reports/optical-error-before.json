@@ -1,0 +1,266 @@
+{
+  "h_kot14sutk55": {
+    "peaks": 211,
+    "estimated": 127,
+    "modelToPhoto": {
+      "median": 2.24,
+      "p90": 3.44
+    },
+    "photoToModel": {
+      "median": 3.1,
+      "p90": 4.41
+    }
+  },
+  "v_kyumatk1": {
+    "peaks": 202,
+    "estimated": 193,
+    "modelToPhoto": {
+      "median": 1.65,
+      "p90": 3
+    },
+    "photoToModel": {
+      "median": 1.74,
+      "p90": 3.06
+    }
+  },
+  "v_kyt14mspk2": {
+    "peaks": 191,
+    "estimated": 192,
+    "modelToPhoto": {
+      "median": 1.04,
+      "p90": 1.4
+    },
+    "photoToModel": {
+      "median": 1.04,
+      "p90": 1.39
+    }
+  },
+  "v_kyt14mssk2": {
+    "peaks": 206,
+    "estimated": 192,
+    "modelToPhoto": {
+      "median": 0.66,
+      "p90": 1.17
+    },
+    "photoToModel": {
+      "median": 0.7,
+      "p90": 1.64
+    }
+  },
+  "v_kot14mutk32": {
+    "peaks": 204,
+    "estimated": 202,
+    "modelToPhoto": {
+      "median": 1.75,
+      "p90": 3.14
+    },
+    "photoToModel": {
+      "median": 1.75,
+      "p90": 3.14
+    }
+  },
+  "h_sdt14mhl1c2": {
+    "peaks": 206,
+    "estimated": 104,
+    "modelToPhoto": {
+      "median": 1.72,
+      "p90": 3.39
+    },
+    "photoToModel": {
+      "median": 3.32,
+      "p90": 5
+    }
+  },
+  "h_nst14s1189": {
+    "peaks": 112,
+    "estimated": 120,
+    "modelToPhoto": {
+      "median": 2.33,
+      "p90": 4.35
+    },
+    "photoToModel": {
+      "median": 2.3,
+      "p90": 4.06
+    }
+  },
+  "h_nsum1133a": {
+    "peaks": 197,
+    "estimated": 192,
+    "modelToPhoto": {
+      "median": 1.47,
+      "p90": 2.85
+    },
+    "photoToModel": {
+      "median": 1.48,
+      "p90": 2.87
+    }
+  },
+  "h_nst14m1176g": {
+    "peaks": 257,
+    "estimated": 271,
+    "modelToPhoto": {
+      "median": 1.43,
+      "p90": 2.62
+    },
+    "photoToModel": {
+      "median": 1.39,
+      "p90": 2.42
+    }
+  },
+  "h_swumak1": {
+    "peaks": 192,
+    "estimated": 186,
+    "modelToPhoto": {
+      "median": 2.6,
+      "p90": 3.59
+    },
+    "photoToModel": {
+      "median": 2.63,
+      "p90": 3.63
+    }
+  },
+  "v_kyt14mssk3": {
+    "peaks": 111,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.55,
+      "p90": 4.93
+    },
+    "photoToModel": {
+      "median": 3.78,
+      "p90": 5.21
+    }
+  },
+  "v_kyk22sssk4": {
+    "peaks": 63,
+    "estimated": 63,
+    "modelToPhoto": {
+      "median": 3.35,
+      "p90": 5.48
+    },
+    "photoToModel": {
+      "median": 3.35,
+      "p90": 5.87
+    }
+  },
+  "v_kyt14mspk3": {
+    "peaks": 107,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.27,
+      "p90": 8.25
+    },
+    "photoToModel": {
+      "median": 3.47,
+      "p90": 4.89
+    }
+  },
+  "v_kot14sutk44": {
+    "peaks": 204,
+    "estimated": 127,
+    "modelToPhoto": {
+      "median": 1.74,
+      "p90": 3.02
+    },
+    "photoToModel": {
+      "median": 2.46,
+      "p90": 4.17
+    }
+  },
+  "v_sdt14mhl1c2": {
+    "peaks": 203,
+    "estimated": 104,
+    "modelToPhoto": {
+      "median": 2.74,
+      "p90": 3.77
+    },
+    "photoToModel": {
+      "median": 3.4,
+      "p90": 4.85
+    }
+  },
+  "h_nwt14sns1191": {
+    "peaks": 101,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.87,
+      "p90": 5
+    },
+    "photoToModel": {
+      "median": 3.96,
+      "p90": 5.23
+    }
+  },
+  "h_skumnstk1": {
+    "peaks": 165,
+    "estimated": 192,
+    "modelToPhoto": {
+      "median": 2.39,
+      "p90": 4.1
+    },
+    "photoToModel": {
+      "median": 2.15,
+      "p90": 3.37
+    }
+  },
+  "h_kgt14sns1191": {
+    "peaks": 90,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.05,
+      "p90": 5.47
+    },
+    "photoToModel": {
+      "median": 3.02,
+      "p90": 5.21
+    }
+  },
+  "h_kgt14sns1221": {
+    "peaks": 79,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.26,
+      "p90": 6.81
+    },
+    "photoToModel": {
+      "median": 2.94,
+      "p90": 5.26
+    }
+  },
+  "v_ksgt14ns1191b": {
+    "peaks": 107,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.08,
+      "p90": 4.97
+    },
+    "photoToModel": {
+      "median": 3.33,
+      "p90": 6.69
+    }
+  },
+  "v_ksgt14ns1221a": {
+    "peaks": 85,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 3.93,
+      "p90": 5.23
+    },
+    "photoToModel": {
+      "median": 3.66,
+      "p90": 6.34
+    }
+  },
+  "v_newt14sns1191b": {
+    "peaks": 88,
+    "estimated": 92,
+    "modelToPhoto": {
+      "median": 4.12,
+      "p90": 6.75
+    },
+    "photoToModel": {
+      "median": 4.03,
+      "p90": 5.71
+    }
+  }
+}

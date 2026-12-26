@@ -1,0 +1,2111 @@
+{
+  "horizontal / コイト電工 / 角形灯器": [
+    "h_ko0mk11",
+    "h_ko0sk11",
+    "h_ko0sk12",
+    "h_ko0ssk10",
+    "h_ko0mk20",
+    "h_ko0sk20",
+    "h_ko0wmk10",
+    "h_ko0wsk10",
+    "h_ko0wmk20",
+    "h_ko0wsk20",
+    "h_ko23sk12",
+    "h_ko23wsk20",
+    "h_ko0sks00",
+    "h_ko0wsks00",
+    "h_ko0ssks00",
+    "h_ko0sks10"
+  ],
+  "horizontal / コイト電工 / P型灯器": [
+    "h_ko24sp2z",
+    "h_ko24msp2z",
+    "h_ko24mp21",
+    "h_ko24sp21",
+    "h_ko24mp22",
+    "h_ko24sp22",
+    "h_ko24msp22",
+    "h_ko24mp2n1",
+    "h_ko24sp2n1",
+    "h_ko24mp2e1",
+    "h_ko24sp2e1",
+    "h_ko24mp2e1b",
+    "h_ko24sp2e1b",
+    "h_ko24msp2e1b",
+    "h_ko24mp2e2b",
+    "h_ko0mps20",
+    "h_ko0sps20",
+    "h_ko0mps21",
+    "h_ko0msps21",
+    "h_ko24mps21",
+    "h_ko24sps21",
+    "h_ko24msps21",
+    "h_koumps4k2",
+    "h_ko24lfs1",
+    "h_ko24lmfs1"
+  ],
+  "horizontal / コイト電工 / F型灯器": [
+    "h_ko0mf10",
+    "h_ko0sf10",
+    "h_ko0wmf10",
+    "h_ko0wsf10",
+    "h_ko0mf21",
+    "h_ko0sf21",
+    "h_ko24mf21",
+    "h_ko24mf31"
+  ],
+  "horizontal / コイト電工 / S型灯器": [
+    "h_ko23ms32",
+    "h_ko23ss32",
+    "h_ko23mss32",
+    "h_ko23mnss31",
+    "h_ko23ms3n1",
+    "h_ko23ss3n1",
+    "h_ko23mss3n1",
+    "h_ko23ms3k1",
+    "h_ko23ms3e3",
+    "h_ko23ss3e3",
+    "h_ko23mss3e3",
+    "h_ko23ms3e3b",
+    "h_ko23ss3e3b",
+    "h_ko23mss3e3b",
+    "h_ko0ms10",
+    "h_ko0ss10",
+    "h_ko0ms11",
+    "h_ko0ss11",
+    "h_ko0ms12",
+    "h_ko0ss12",
+    "h_ko0mss12",
+    "h_ko23ms13",
+    "h_ko23ss13",
+    "h_ko23ms21",
+    "h_ko23ss21",
+    "h_ko23ms31",
+    "h_ko23ss31",
+    "h_ko23mss31"
+  ],
+  "horizontal / コイト電工 / 信号電材ボディ灯器": [
+    "h_ko23mdza1",
+    "h_ko23sdza1",
+    "h_ko23msdza1",
+    "h_ko23mdzad1",
+    "h_ko23sdzan1",
+    "h_ko23mdzadz1",
+    "h_ko23mdzae1",
+    "h_ko23mdzae1b",
+    "h_ko23sdzae1",
+    "h_ko23mdzde1b",
+    "h_kot14mdzt2k3",
+    "h_kot14mdzt2k4"
+  ],
+  "horizontal / コイト電工 / A型灯器": [
+    "h_ko23ma1",
+    "h_ko23s2ae1",
+    "h_ko23s2ae1b",
+    "h_ko23mae1",
+    "h_ko23mae1b",
+    "h_ko23sae1",
+    "h_ko23sae1b",
+    "h_ko23man1",
+    "h_ko23s2an1",
+    "h_ko23man2",
+    "h_ko23man2b",
+    "h_ko23san2b",
+    "h_ko23mak1",
+    "h_ko23mak2"
+  ],
+  "horizontal / コイト電工 / D型灯器": [
+    "h_ko23mde1",
+    "h_ko23mde1b",
+    "h_ko23sde1",
+    "h_ko23sde1b",
+    "h_ko23mde1f",
+    "h_ko23mde2",
+    "h_ko23mde2b",
+    "h_koumde2",
+    "h_koumde2b",
+    "h_kousde2b",
+    "h_kot14mde2",
+    "h_kot14mde2b",
+    "h_ko23mdn12",
+    "h_ko23mdn12b",
+    "h_ko23mdn13b",
+    "h_ko23sdn12",
+    "h_ko23sdn12b",
+    "h_ko23sdn23b",
+    "h_ko23mdn22",
+    "h_ko23mdn22b",
+    "h_ko23mdn23b",
+    "h_koumdn22",
+    "h_koumdn22b",
+    "h_koumdn23",
+    "h_koumdn23b",
+    "h_ko23mdk1",
+    "h_ko23mdk2",
+    "h_ko23mdk2f",
+    "h_koumdk2f",
+    "h_ko23mdl1",
+    "h_ko23mdn12l1",
+    "h_koumdl1",
+    "h_koumdn23l1",
+    "h_koumdk31",
+    "h_koumdk32",
+    "h_koumdk34",
+    "h_koumdk35",
+    "h_koumdk42",
+    "h_koumdk32m",
+    "h_koumdk32m2",
+    "h_koumdn23k2",
+    "h_kokmdk31",
+    "h_kokmdk34",
+    "h_kot14mdk42",
+    "h_kot14mdk35",
+    "h_kot14mdk46"
+  ],
+  "horizontal / コイト電工 / T型灯器": [
+    "h_koumtk32n",
+    "h_koumtk32",
+    "h_koumtk42",
+    "h_kokmtk34n",
+    "h_kokmtk42n",
+    "h_kokstk42n",
+    "h_kot14mtk42",
+    "h_kot14mtk46",
+    "h_kot14mt2k42",
+    "h_kot14mt2k35",
+    "h_kot14mt2k52",
+    "h_kot14mt2k46",
+    "h_kot14mt2k66",
+    "h_kokmt2k42n",
+    "h_kokst2k42n",
+    "h_kokmt2k52n",
+    "h_kokst2k52n",
+    "h_kokmt2k62n",
+    "h_kot14mt3k52",
+    "h_kot14mt3k35",
+    "h_kot14mt3k46",
+    "h_kot14mt3k62",
+    "h_kot14mt3k66"
+  ],
+  "horizontal / コイト電工 / フラット型灯器": [
+    "h_kot14mutk32",
+    "h_kot14mutk43",
+    "h_kot14sutk44"
+  ],
+  "horizontal / 日本信号 / 角形灯器": [
+    "h_ns0sk01",
+    "h_ns0sk11",
+    "h_ns0sk12",
+    "h_ns0mk21",
+    "h_ns0sk21",
+    "h_ns0ssk21",
+    "h_ns0mk31",
+    "h_ns0sk31",
+    "h_ns23sk31",
+    "h_ns0wsk11",
+    "h_ns0wmk21",
+    "h_ns0wsk21",
+    "h_ns0wsk31",
+    "h_ns23wsk31"
+  ],
+  "horizontal / 日本信号 / 三協製ボディ灯器": [
+    "h_ns0mp11",
+    "h_ns0sp11",
+    "h_ns0msp11",
+    "h_ns0mp1e",
+    "h_ns0sp1e",
+    "h_ns24mp11",
+    "h_ns24sp11",
+    "h_ns24mp1e",
+    "h_ns24sp1e",
+    "h_ns0mpb1",
+    "h_ns0spb1",
+    "h_ns24mpn1",
+    "h_ns24lf1",
+    "h_ns0lmf1",
+    "h_ns24mjp1",
+    "h_nsumjp1",
+    "h_nsumjpk1",
+    "h_nsumjpk2"
+  ],
+  "horizontal / 日本信号 / FRP製灯器": [
+    "h_ns0mf11",
+    "h_ns0mf21",
+    "h_ns24mf21"
+  ],
+  "horizontal / 日本信号 / 丸型灯器": [
+    "h_ns23ms31g",
+    "h_ns23s1s31g",
+    "h_ns23s2s31g",
+    "h_ns23ms1s31g",
+    "h_ns23ms31",
+    "h_ns23s1s31",
+    "h_ns23s2s31",
+    "h_ns23ms1s31",
+    "h_ns23ms3e2",
+    "h_ns23s1s3e2",
+    "h_ns23s2s3e2",
+    "h_ns23ms1s3e2",
+    "h_ns23ms2s3e2",
+    "h_ns23ms3e2b",
+    "h_ns23s1s3e2b",
+    "h_ns23s2s3e2b",
+    "h_ns23ms3b1",
+    "h_ns23s1s3b1",
+    "h_ns23s2s3b1",
+    "h_ns23ms1sb1",
+    "h_ns23ms3n1",
+    "h_ns23s2s3n1",
+    "h_ns0ms11",
+    "h_ns0ss11",
+    "h_ns0mss11",
+    "h_ns0ms11a",
+    "h_ns0ss11a",
+    "h_ns0ms21a",
+    "h_ns0ss21a",
+    "h_ns0ms21",
+    "h_ns0ss21",
+    "h_ns0mss21",
+    "h_ns23ms21",
+    "h_ns23ss21",
+    "h_ns23ss21g"
+  ],
+  "horizontal / 日本信号 / 信号電材ボディ灯器": [
+    "h_ns0mdzae1",
+    "h_ns0mdzae1b",
+    "h_ns0sdzae1",
+    "h_ns23mdzae1b",
+    "h_ns23sdzae1b",
+    "h_ns23mdzate1b",
+    "h_ns23sdzate1b",
+    "h_ns0mdza1",
+    "h_ns0sdza1",
+    "h_ns23mdzas1",
+    "h_ns0mdzab1",
+    "h_ns0mdzan1",
+    "h_ns0sdzan1",
+    "h_ns23sdzan1",
+    "h_ns23mdzde1b",
+    "h_ns23sdzde1b",
+    "h_ns23mdzdn1",
+    "h_ns23mdzdk2",
+    "h_ns0mdzde2b",
+    "h_ns0mdzdn1",
+    "h_ns0mdzdk3"
+  ],
+  "horizontal / 日本信号 / コイトボディ灯器": [
+    "h_ns23skoae1b",
+    "h_nsum1165a",
+    "h_nsum1165ab",
+    "h_nsum1168ab",
+    "h_nst14m1165a",
+    "h_nst14m1165ab",
+    "h_nst14m1168ab",
+    "h_ns0skop22"
+  ],
+  "horizontal / 日本信号 / アルミ製分割型灯器": [
+    "h_ns23mae1",
+    "h_ns23sae1",
+    "h_ns23msae1",
+    "h_ns23mae1b",
+    "h_ns23sae1b",
+    "h_ns23mae2",
+    "h_ns23mae2b",
+    "h_ns23mab1",
+    "h_ns23sab1",
+    "h_ns0man1",
+    "h_ns0san1",
+    "h_ns23man1",
+    "h_ns23san1",
+    "h_ns0m1082a",
+    "h_ns0m1098a",
+    "h_nsum1098a",
+    "h_nsum1125a",
+    "h_nsk22m1126a",
+    "h_nsum1104a"
+  ],
+  "horizontal / 日本信号 / アルミ製一体型灯器": [
+    "h_nsum1110a",
+    "h_nsum1110ab",
+    "h_nst14m1110ab",
+    "h_nsum1113a",
+    "h_nsk22m1122k",
+    "h_nsum1122a2",
+    "h_nsum1141c",
+    "h_nsum1104ad",
+    "h_nst14m1141c",
+    "h_nst14m1141e"
+  ],
+  "horizontal / 日本信号 / 薄型灯器1世代": [
+    "h_nsum1153a",
+    "h_nst14m1153a",
+    "h_nst14m1153m",
+    "h_nsk22m1132a",
+    "h_nsk22s1150a",
+    "h_nst14m1170a",
+    "h_nsk22m1151n",
+    "h_nst14m1153mc"
+  ],
+  "horizontal / 日本信号 / 薄型灯器2世代": [
+    "h_nsk22s1186ak",
+    "h_nst14m1176a1",
+    "h_nst14m1176a2",
+    "h_nsk22m1177a1",
+    "h_nsk22m1177a2",
+    "h_nsk22s1186ac"
+  ],
+  "horizontal / 日本信号 / 薄型灯器3世代": [
+    "h_nst14s1191",
+    "h_nst14s1197",
+    "h_nst14s1201",
+    "h_nsk47s1203",
+    "h_nst14s1221"
+  ],
+  "horizontal / 京三製作所 / 角形灯器": [
+    "h_ks0skt1",
+    "h_ks0skt2",
+    "h_ks0skz2",
+    "h_ks0ssk2",
+    "h_ks0mkt3",
+    "h_ks0skt3",
+    "h_ks0skz3",
+    "h_ks0skz3f",
+    "h_ks0wmk3",
+    "h_ks0wsk3",
+    "h_ks0wsk2",
+    "h_ks0tmk3",
+    "h_ks0tsk3",
+    "h_ks23mkt3",
+    "h_ks23skt3",
+    "h_ks23tmk3",
+    "h_ks23wsk3"
+  ],
+  "horizontal / 京三製作所 / 三協製ボディ灯器": [
+    "h_ks0mp11",
+    "h_ks0sp11",
+    "h_ks0msp11",
+    "h_ks24mp11",
+    "h_ks24sp11",
+    "h_ks24msp11",
+    "h_ks24mp1e",
+    "h_ks24sp1e",
+    "h_ks24mp1b",
+    "h_ks24lf11",
+    "h_ks24lmf11",
+    "h_ks24mjp1n",
+    "h_ksumjpe0",
+    "h_ksumjp1n",
+    "h_ksumjp1k1",
+    "h_ksumjp1l",
+    "h_ksumja1n",
+    "h_ksumja1k1",
+    "h_ksumja1k2",
+    "h_ksumja2n1",
+    "h_ksumja2k1",
+    "h_ksumjt1k1"
+  ],
+  "horizontal / 京三製作所 / FRP製灯器": [
+    "h_ks0mf1",
+    "h_ks0sf1",
+    "h_ks0mf2",
+    "h_ks0sf2",
+    "h_ks24mf3"
+  ],
+  "horizontal / 京三製作所 / 丸型灯器": [
+    "h_ks23ms31",
+    "h_ks23ss31",
+    "h_ks23mss31",
+    "h_ks23ms3e1",
+    "h_ks23ms3e2",
+    "h_ks23ss3e2",
+    "h_ks23mss3e2",
+    "h_ks23ms3e2b",
+    "h_ks23ss3e2b",
+    "h_ks23mss3e2b",
+    "h_ks23ms3n1",
+    "h_ks23ss3n1",
+    "h_ks23ms3n2",
+    "h_ks23ss3n2",
+    "h_ks23ms3k1",
+    "h_ks0ms11",
+    "h_ks0ss11",
+    "h_ks0mss11",
+    "h_ks23ms11",
+    "h_ks23ss11",
+    "h_ks0ms21",
+    "h_ks0ss21",
+    "h_ks23ms21",
+    "h_ks23ss21",
+    "h_ks23mss21"
+  ],
+  "horizontal / 京三製作所 / 信号電材ボディ灯器": [
+    "h_ks23mdza1",
+    "h_ks23sdza1",
+    "h_ks23mdzaq1",
+    "h_ks23mdzae0",
+    "h_ks23mdzae1",
+    "h_ks23sdzae1",
+    "h_ks23mdzaqe1",
+    "h_ks23mdzae1b",
+    "h_ks23sdzae1b",
+    "h_ks23mdzate1b",
+    "h_ks23sdzate1b",
+    "h_ks23mdzan1",
+    "h_ks23sdzan1",
+    "h_ks23mdzab1",
+    "h_ks23mdzak1",
+    "h_ks23sdzk1",
+    "h_ks23mdzde1b",
+    "h_ks23sdzde1b",
+    "h_kst14msdk4",
+    "h_ksk22msdk4",
+    "h_ksk22ssdk4",
+    "h_kst14ssmk5"
+  ],
+  "horizontal / 京三製作所 / コイトボディ灯器": [
+    "h_ks23mkoae1b",
+    "h_ks23skoae1b",
+    "h_ks23mkoan1b",
+    "h_ks23skoan1b",
+    "h_ks23wskok1",
+    "h_ks23mkode1b",
+    "h_ks23skode1b",
+    "h_ks23mkodn1b",
+    "h_ks23skodn1b",
+    "h_ksumkode2",
+    "h_ksumkode2b",
+    "h_ksumkodk2"
+  ],
+  "horizontal / 京三製作所 / アルミ製分割型灯器": [
+    "h_ks23ma1",
+    "h_ks23sa1",
+    "h_ks23mae1",
+    "h_ks23mae1b",
+    "h_ks23sae1",
+    "h_ks23sae1b",
+    "h_ks23mab1",
+    "h_ks23sab1",
+    "h_ks23mas1",
+    "h_ks23mak1",
+    "h_ks23mak2",
+    "h_ks23mae1k2"
+  ],
+  "horizontal / 京三製作所 / VLA(通称かまぼこ)": [
+    "h_ks23sla1",
+    "h_ks23mlae1",
+    "h_ks23mlae1b",
+    "h_ks23slae1",
+    "h_ks23slae1b",
+    "h_ks23mlab1",
+    "h_ks23slab1",
+    "h_ks23mlas1",
+    "h_ksumlae1",
+    "h_ksumlae1b",
+    "h_ksumlas1",
+    "h_ks23mlak1",
+    "h_ks23mlak2",
+    "h_ks23mlal1",
+    "h_ksumlak1",
+    "h_ksumlak2",
+    "h_ksumlal1"
+  ],
+  "horizontal / 京三製作所 / VAC(通称おまる)": [
+    "h_ksumac1",
+    "h_ksumace1",
+    "h_ksumace1b",
+    "h_ksumacb1",
+    "h_ksumacs1",
+    "h_ksumack1",
+    "h_ksumack2",
+    "h_ksumack3",
+    "h_ksumack4",
+    "h_ksumacl1"
+  ],
+  "horizontal / 京三製作所 / VAT(薄型1世代)": [
+    "h_ksumatk1",
+    "h_ksumatk2",
+    "h_ksumatk2n",
+    "h_ksk22matk1n",
+    "h_ksk22satk1n",
+    "h_ksk22matk2n",
+    "h_ksk22satk2n",
+    "h_ksk22matk3n",
+    "h_kst14matk3"
+  ],
+  "horizontal / 京三製作所 / VSP(薄型2世代)": [
+    "h_kst14mspk2",
+    "h_kst14mspk3"
+  ],
+  "horizontal / 京三製作所 / VSS(薄型3世代)": [
+    "h_kst14mssk2",
+    "h_ksk22sssk2",
+    "h_kst14mssk3",
+    "h_ksk22mssk3",
+    "h_kst14mssk4",
+    "h_ksk22mssk4",
+    "h_ksk22sssk4"
+  ],
+  "horizontal / 信号電材 / アルミ製分割型灯器": [
+    "h_sd23mae1b",
+    "h_sd23sae1b",
+    "h_sd23man1",
+    "h_sd23san1",
+    "h_sd23mak1"
+  ],
+  "horizontal / 信号電材 / アルミ製一体型灯器": [
+    "h_sd23mde1",
+    "h_sd23mde1b",
+    "h_sd23sde1b",
+    "h_sd23mde2b",
+    "h_sd23mdn1",
+    "h_sd23sdn1",
+    "h_sdumde2",
+    "h_sdumde2b",
+    "h_sdumdn1",
+    "h_sd23mdk1",
+    "h_sd23mdk2",
+    "h_sdumdk1",
+    "h_sdumdk2",
+    "h_sdumdk3",
+    "h_sdumdk3c"
+  ],
+  "horizontal / 信号電材 / 樹脂製分割型灯器": [
+    "h_sdumpk3"
+  ],
+  "horizontal / 信号電材 / 他社製灯器": [
+    "h_sd23mkyae0",
+    "h_sdt14mkout2c2"
+  ],
+  "horizontal / 信号電材 / 薄型灯器": [
+    "h_sdumt0k3nl",
+    "h_sdumt1k3",
+    "h_sdumt1k3r",
+    "h_sdumt2k3",
+    "h_sdust2k3",
+    "h_sdumt2k3s",
+    "h_sdumt2k4",
+    "h_sdt14mt2k3",
+    "h_sdt14mt2c2",
+    "h_sdt14mt3c2",
+    "h_sdumt2e2",
+    "h_sdumt2e2b",
+    "h_sdt14mt2e2",
+    "h_sdt14mt2e2b",
+    "h_sdk22mt1k3",
+    "h_sdk22mt2k3",
+    "h_sdk22st2k3",
+    "h_sdk22mt2c2",
+    "h_sdk22st2c2"
+  ],
+  "horizontal / 信号電材 / 薄型フードレス仕様": [
+    "h_sdt14mhl2c2",
+    "h_sdt14shl3k5"
+  ],
+  "horizontal / 松下電器 / FRP製灯器": [
+    "h_mt0mf11",
+    "h_mt0mf21"
+  ],
+  "horizontal / 松下電器 / 三協製丸型灯器": [
+    "h_mt24mp21",
+    "h_mt24sp21",
+    "h_mt24mp2e1",
+    "h_mt24sp2e1",
+    "h_mt24mp2k1",
+    "h_mt24mlf11",
+    "h_mt24m2lfk",
+    "h_mt0mp11",
+    "h_mt0sp11",
+    "h_mt0sp12",
+    "h_mt0msp11",
+    "h_mt0mp21",
+    "h_mt0sp21",
+    "h_mt0msp21",
+    "h_mt0mp2e1",
+    "h_mt0sp2e1",
+    "h_mt0mp2b1"
+  ],
+  "horizontal / 松下電器 / 京三製分割型灯器": [
+    "h_mt23mkya1",
+    "h_mt23skya1",
+    "h_mt23mkyae0",
+    "h_mt23skyae0",
+    "h_mt23mkyae1b",
+    "h_mt23mkyas1",
+    "h_mt23mkyak1",
+    "h_mt23mkyak2",
+    "h_mt23mkyd1",
+    "h_mt23mkyde0",
+    "h_mt23mkydn1",
+    "h_mtumkydn1"
+  ],
+  "horizontal / 松下電器 / 三協製分割型灯器": [
+    "h_mt24mjpn1",
+    "h_mtumjpn1",
+    "h_mtumjpk1",
+    "h_mtumjpk3",
+    "h_mtumjan1",
+    "h_mtumjak2",
+    "h_mtumjak3"
+  ],
+  "horizontal / 三協高分子 / 樹脂製丸型灯器": [
+    "h_sb0sp11",
+    "h_sb0mp1e",
+    "h_sb0sp1e",
+    "h_sb24mp11",
+    "h_sb24sp11",
+    "h_sb24mp1e",
+    "h_sb24sp1e"
+  ],
+  "horizontal / 三協高分子 / 厚型分割型灯器": [
+    "h_sb24mjp1n",
+    "h_sbumjp1n",
+    "h_sbumja1n",
+    "h_sbumja2n",
+    "h_sbumja1k"
+  ],
+  "horizontal / 三協高分子 / 薄型分割型灯器": [
+    "h_sbumjt1k",
+    "h_sbt14mjt1k",
+    "h_sbk22mjt1k",
+    "h_sbk22sjt1k"
+  ],
+  "horizontal / 三協高分子 / 薄型三世代灯器": [
+    "h_sbt14mjt2k"
+  ],
+  "horizontal / 星和電機 / 厚型分割型灯器": [
+    "h_swk22mak1"
+  ],
+  "horizontal / 星和電機 / 薄型分割型灯器": [
+    "h_swumtk1n",
+    "h_swumtk1",
+    "h_swt14mtk1",
+    "h_swk22mtk1",
+    "h_swk22stk1"
+  ],
+  "horizontal / 星和電機 / 信号電材ボディ灯器": [
+    "h_swt14mdzk1",
+    "h_swt14mdzk2",
+    "h_swt14mdzc1",
+    "h_swt14mdzc2",
+    "h_swt14mdzhl3k5"
+  ],
+  "vertical / コイト電工 / 角形灯器": [
+    "v_ko0sks00",
+    "v_ko0sk11",
+    "v_ko23sk12",
+    "v_ko23ssk12"
+  ],
+  "vertical / コイト電工 / 自転車用灯器": [
+    "v_ko0ssck1",
+    "v_ko0ssk3k"
+  ],
+  "vertical / コイト電工 / P型灯器": [
+    "v_ko24mp2z",
+    "v_ko24sp2z",
+    "v_ko24msp2z",
+    "v_ko24mp21",
+    "v_ko24sp21",
+    "v_ko24mp22",
+    "v_ko24sp22",
+    "v_ko24msp22",
+    "v_ko24msp2n1",
+    "v_ko24mp2e1",
+    "v_ko24mp2e1b",
+    "v_ko24sp2e1b",
+    "v_ko24msp2e1b",
+    "v_koumps4k2",
+    "v_ko24lf11"
+  ],
+  "vertical / コイト電工 / S型灯器": [
+    "v_ko23ms21",
+    "v_ko23ss21",
+    "v_ko23ms31",
+    "v_ko23ss31",
+    "v_ko23mss31",
+    "v_ko23ms32",
+    "v_ko23ss32",
+    "v_ko23mss32",
+    "v_ko23ms3n1",
+    "v_ko23ss3n1",
+    "v_ko23ms3e3",
+    "v_ko23ss3e3",
+    "v_ko23mss3e3",
+    "v_ko23ms3e3b",
+    "v_ko23ss3e3b",
+    "v_ko0ms12",
+    "v_ko0ss12",
+    "v_ko23ms13",
+    "v_ko23ss13"
+  ],
+  "vertical / コイト電工 / 信号電材ボディ灯器": [
+    "v_ko23mdza1",
+    "v_ko23sdza1",
+    "v_ko23sdzae1"
+  ],
+  "vertical / コイト電工 / A型灯器": [
+    "v_ko23mae1",
+    "v_ko23sae1",
+    "v_ko23s2ae1",
+    "v_ko23mae1b",
+    "v_ko23sae1b",
+    "v_ko23s2ae1b",
+    "v_ko23man2",
+    "v_ko23man2b",
+    "v_ko23san2b"
+  ],
+  "vertical / コイト電工 / D型灯器": [
+    "v_ko23mde1",
+    "v_ko23sde1",
+    "v_ko23mde2",
+    "v_ko23mde1b",
+    "v_ko23sde1b",
+    "v_koumde2",
+    "v_koumde2b",
+    "v_ko23mdn12",
+    "v_ko23mdn12b",
+    "v_ko23sdn12b",
+    "v_ko23mdn22",
+    "v_ko23mdn22b",
+    "v_koumdn22",
+    "v_ko23mdn13b",
+    "v_ko23mdn23b",
+    "v_ko23sdn23b",
+    "v_koumdn23",
+    "v_koumdn23b",
+    "v_ko23mdk1",
+    "v_ko0mdk2",
+    "v_ko23mdl1",
+    "v_kok22mdk31",
+    "v_kok22mdk34",
+    "v_koumdk31",
+    "v_koumdk32",
+    "v_koumdk42",
+    "v_koumdk35",
+    "v_koumdl1",
+    "v_koumdn23l"
+  ],
+  "vertical / コイト電工 / T型灯器": [
+    "v_koumtk32",
+    "v_koumtk42",
+    "v_kot14mtk42",
+    "v_kok22mtk42",
+    "v_kok22stk42",
+    "v_kot14mt2k42",
+    "v_kot14mt2k52",
+    "v_kot14mt2k46",
+    "v_kot14mt2k62",
+    "v_kok22mt2k52n",
+    "v_kok22st2k52n",
+    "v_kok22mt2k62n",
+    "v_kot14mt3k35",
+    "v_kot14mt3k46",
+    "v_kot14mt3k52",
+    "v_kot14mt3k62",
+    "v_kot14mt3k66"
+  ],
+  "vertical / コイト電工 / フラット型灯器": [
+    "v_kot14mutk43"
+  ],
+  "vertical / 日本信号 / 角形灯器": [
+    "3v_ns0ssk00",
+    "3v_ns0sk11",
+    "3v_ns0ssk21",
+    "3v_ns0mk21",
+    "3v_ns0sk21",
+    "3v_ns0sk31",
+    "3v_ns23sk31"
+  ],
+  "vertical / 日本信号 / 三協製ボディ灯器": [
+    "3v_ns0mp11",
+    "3v_ns0sp11",
+    "3v_ns0msp11",
+    "3v_ns24mp11",
+    "3v_ns24sp11",
+    "3v_ns24msp11",
+    "3v_ns0mp1e",
+    "3v_ns24mp1e",
+    "3v_ns24sp1e",
+    "3v_ns24mpb1",
+    "3v_nsumjp1n",
+    "3v_nsumjp1k1"
+  ],
+  "vertical / 日本信号 / FRP製灯器": [
+    "3v_ns0mf11",
+    "3v_ns0mf21",
+    "3v_ns0sf21"
+  ],
+  "vertical / 日本信号 / 丸型灯器": [
+    "3v_ns23s2s3n1",
+    "3v_ns23ms3e2b",
+    "3v_ns23s1s3e2b",
+    "3v_ns23s2s3e2b",
+    "3v_ns23ms3e2",
+    "3v_ns23s1s3e2",
+    "3v_ns23s2s3e2",
+    "3v_ns23ms1s3e2",
+    "3v_ns23ms2s3e2",
+    "3v_ns0ss11",
+    "3v_ns0ms21",
+    "3v_ns0ss21",
+    "3v_ns23ss21",
+    "3v_ns23ms31",
+    "3v_ns23s1s31",
+    "3v_ns23s2s31",
+    "3v_ns23ms1s31",
+    "3v_ns23ms2s31",
+    "3v_ns23ms31g",
+    "3v_ns23s1s31g",
+    "3v_ns23ms1s31g"
+  ],
+  "vertical / 日本信号 / 信号電材ボディ灯器": [
+    "3v_ns0mdza1",
+    "3v_ns0sdza1",
+    "3v_ns0sdzan1",
+    "3v_ns0mdzae1",
+    "3v_ns0sdzae1",
+    "3v_ns0sdzae1b",
+    "3v_ns23sdzde1b",
+    "3v_ns23mdzdn1"
+  ],
+  "vertical / 日本信号 / アルミ製分割型灯器": [
+    "3v_ns23mae1",
+    "3v_ns23sae1",
+    "3v_ns23msae1",
+    "3v_ns23mae1b",
+    "3v_ns23sae1b",
+    "3v_ns23mab1",
+    "3v_ns23sab1",
+    "3v_ns0san1",
+    "3v_ns23man1",
+    "3v_ns23san1",
+    "3v_ns0m1098c",
+    "3v_nsk22m1126c",
+    "3v_nsum1098e",
+    "3v_nsum1125f",
+    "3v_nsum1104c"
+  ],
+  "vertical / 日本信号 / アルミ製一体型灯器": [
+    "3v_nsum1110c",
+    "3v_nsum1110fb",
+    "3v_nsum1113c",
+    "3v_nst14m1113f",
+    "3v_nsk22m1122l",
+    "3v_nsum1122c2",
+    "3v_nsum1122ct"
+  ],
+  "vertical / 日本信号 / 薄型灯器1世代": [
+    "3v_nsum1153e",
+    "3v_nsus1150e",
+    "3v_nst14m1153e",
+    "3v_nst14m1153n",
+    "3v_nsk22m1153f",
+    "3v_nst14m1170b",
+    "3v_nsk22m1151n"
+  ],
+  "vertical / 日本信号 / 薄型灯器2世代": [
+    "3v_nst14m1176b1",
+    "3v_nsk22m1177b1",
+    "3v_nsk22s1186bk",
+    "3v_nst14m1176b2",
+    "3v_nsk22s1186bc"
+  ],
+  "vertical / 日本信号 / 薄型灯器3世代": [
+    "3v_nst14s1191",
+    "3v_nst14s1197",
+    "3v_nst14s1221",
+    "3v_nsk47s1203",
+    "3v_nst14s1201"
+  ],
+  "vertical / 京三製作所 / 角形灯器": [
+    "v_ky0skz3",
+    "v_ky0skz3f",
+    "v_ky0sssk1",
+    "v_ky0mkt3",
+    "v_ky0ssk1",
+    "v_ky23mkt3",
+    "v_ky23skt3",
+    "v_ky23ssk1"
+  ],
+  "vertical / 京三製作所 / 三協製ボディ灯器": [
+    "v_ky24mp11",
+    "v_ky24sp11",
+    "v_ky24msp11",
+    "v_ky24mp1e",
+    "v_ky24sp1e",
+    "v_kyumjp1n1",
+    "v_kyumjp1l1",
+    "v_kyumja1n1",
+    "v_kyumja1k1",
+    "v_kyumjt1k1"
+  ],
+  "vertical / 京三製作所 / FRP製灯器": [
+    "v_ky24mf3"
+  ],
+  "vertical / 京三製作所 / 丸型灯器": [
+    "v_ky23ms31",
+    "v_ky23ss31",
+    "v_ky23mss31",
+    "v_ky23ms3e2",
+    "v_ky23ss3e2",
+    "v_ky23mss3e2",
+    "v_ky23ms3e1",
+    "v_ky23ms3e2b",
+    "v_ky23ss3e2b",
+    "v_ky23ms3b1",
+    "v_ky23ss3b1",
+    "v_ky0ss11",
+    "v_ky23ms11",
+    "v_ky23ss11",
+    "v_ky0ms21",
+    "v_ky0ss21",
+    "v_ky23ms21",
+    "v_ky23ss21"
+  ],
+  "vertical / 京三製作所 / 信号電材ボディ灯器": [
+    "v_ky23mdza1",
+    "v_ky23sdza1",
+    "v_ky23mdzae1",
+    "v_ky23mdzae1b",
+    "v_ky23sdzae1",
+    "v_ky0sdzae1b",
+    "v_ky23mdzde1b",
+    "v_ky23sdzde1b",
+    "v_kst14msdk4",
+    "v_ksk22msdk4",
+    "v_ksk22ssdk4",
+    "v_kst14ssmk5"
+  ],
+  "vertical / 京三製作所 / コイトボディ灯器": [
+    "v_ky23skoae1b",
+    "v_ky23skode1b",
+    "v_ky23skoan1b",
+    "v_ky23skodn1b",
+    "v_kyumkode2"
+  ],
+  "vertical / 京三製作所 / アルミ製分割型灯器": [
+    "v_ky23ma1",
+    "v_ky23sa1",
+    "v_ky23mab1",
+    "v_ky23sab1",
+    "v_ky23mae1",
+    "v_ky23sae1",
+    "v_ky23mae1b",
+    "v_ky23sae1b"
+  ],
+  "vertical / 京三製作所 / VLA(通称かまぼこ)": [
+    "v_ky23mlab1",
+    "v_ky23mlas1",
+    "v_ky23slae1",
+    "v_ky23mlae1b",
+    "v_ky23slae1b",
+    "v_kyumlae1",
+    "v_ky23mlak1",
+    "v_ky23mlal1",
+    "v_ky23mlak2",
+    "v_kyumlal1"
+  ],
+  "vertical / 京三製作所 / VAC(通称おまる)": [
+    "v_kyumace1",
+    "v_kyumace1b",
+    "v_kyumacb1",
+    "v_kyumacs1",
+    "v_kyumack1",
+    "v_kyumack2",
+    "v_kyumace1k2",
+    "v_kyumack3",
+    "v_kyumack4",
+    "v_kyumacl1"
+  ],
+  "vertical / 京三製作所 / VAT(薄型1世代)": [
+    "v_kyumatk2",
+    "v_kyt14matk3",
+    "v_kyk22matk1",
+    "v_kyk22matk2"
+  ],
+  "vertical / 京三製作所 / VSS(薄型3世代)": [
+    "v_kyk22sssk2",
+    "v_kyk22mssk3",
+    "v_kyt14mssk4n"
+  ],
+  "vertical / 信号電材 / アルミ製分割型灯器": [
+    "v_sd0san1",
+    "v_sd0msan1",
+    "v_sd23man1",
+    "v_sd23san1",
+    "v_sd23sae1"
+  ],
+  "vertical / 信号電材 / アルミ製一体型灯器": [
+    "v_sd23mde1",
+    "v_sd23mde1b",
+    "v_sd23mdn1",
+    "v_sd23sdn1",
+    "v_sdumde1",
+    "v_sdusde1",
+    "v_sdumde1b",
+    "v_sdumdn1",
+    "v_sdumdk2"
+  ],
+  "vertical / 信号電材 / 薄型灯器": [
+    "v_sdt14mt2e2",
+    "v_sdt14mt2e2b",
+    "v_sdk22mt0k3",
+    "v_sdk22mt2k3",
+    "v_sdk22st2k3",
+    "v_sdk22mt2c2"
+  ],
+  "vertical / 信号電材 / コイト製灯器": [
+    "v_sdt14mkout2c2"
+  ],
+  "vertical / 信号電材 / 薄型フードレス仕様": [
+    "v_sdt14mhl2c2",
+    "v_sdt14shl3k5"
+  ],
+  "vertical / 松下電器 / FRP製灯器": [
+    "v_mt0mf11"
+  ],
+  "vertical / 松下電器 / 三協製丸型灯器": [
+    "v_mt0sp12",
+    "v_mt0mp21",
+    "v_mt0sp21",
+    "v_mt0mp2e1",
+    "v_mt0msp21",
+    "v_mt24mp21",
+    "v_mt24sp21",
+    "v_mt24mp2e1"
+  ],
+  "vertical / 松下電器 / 京三製分割型灯器": [
+    "v_mt23mkya1",
+    "v_mt23skya1",
+    "v_mt23mkyae0",
+    "v_mt23skyae0",
+    "v_mt23mkyas1",
+    "v_mt23mkyd1",
+    "v_mt23mkyde0",
+    "v_mt23mkyds1"
+  ],
+  "vertical / 松下電器 / 三協製分割型灯器": [
+    "v_mtumjps1",
+    "v_mtumjas1",
+    "v_mtumjak2",
+    "v_mtumjak3"
+  ],
+  "vertical / 三協高分子 / 樹脂丸型灯器": [
+    "3v_sk0sp11"
+  ],
+  "vertical / 三協高分子 / 厚型分割型灯器": [
+    "3v_skumja1n1",
+    "3v_skumja1k1",
+    "3v_skumja2n1"
+  ],
+  "vertical / 三協高分子 / 薄型分割型灯器": [
+    "3v_skumjt1k1",
+    "3v_skt14mjt1k1"
+  ],
+  "vertical / 星和電機 / 厚型分割型灯器": [
+    "v_swumak1",
+    "v_swk22mak1"
+  ],
+  "vertical / 星和電機 / 薄型分割型灯器": [
+    "v_swumtk1",
+    "v_swt14mtk1",
+    "v_swk22mtk1",
+    "v_swk22stk1"
+  ],
+  "vertical / 星和電機 / 信号電材ボディ灯器": [
+    "v_swt14mdztk1",
+    "v_swt14mdztk2",
+    "v_swt14mdztc1",
+    "v_swt14mdztc2"
+  ],
+  "arrow / コイト電工 / 角形灯器": [
+    "ya_ko0sk20_1"
+  ],
+  "arrow / コイト電工 / P型灯器": [
+    "ya_ko24mp2z_1",
+    "ya_ko24sp2z_1",
+    "ya_ko24mp21_1",
+    "ya_ko24sp21_1",
+    "ya_ko24mp22_1",
+    "ya_ko24sp22_1",
+    "ya_ko24sp22_3",
+    "ya_ko24mp2e3_1",
+    "ya_ko24mp2e3_3",
+    "ya_ko24sp2e3_1"
+  ],
+  "arrow / コイト電工 / F型灯器": [
+    "ya_ko0mf10_1",
+    "ya_ko0sf10_1",
+    "ya_ko24mps21_1",
+    "ya_ko24lf1_1",
+    "ya_koumps4l22_1",
+    "ya_koumps4l22_2"
+  ],
+  "arrow / コイト電工 / S型灯器": [
+    "ya_ko23ms21_1",
+    "ya_ko23ss21_1",
+    "ya_ko23ms31_1",
+    "ya_ko23ms32_1",
+    "ya_ko23ms32_3",
+    "ya_ko23ss32_1",
+    "ya_ko23ms3e3_1",
+    "ya_ko23ms3e3_3",
+    "ya_ko23ss3e3_1",
+    "ya_ko23ss3e3_3",
+    "ya_ko23ms3l23_1",
+    "ya_ko0ms10_1",
+    "ya_ko0ss10_1",
+    "ya_ko23ms11_1"
+  ],
+  "arrow / コイト電工 / 信号電材ボディ灯器": [
+    "ya_ko23mdza1_1",
+    "ya_ko23mdzae1_1",
+    "ya_ko23mdzae1_3"
+  ],
+  "arrow / コイト電工 / A型灯器": [
+    "ya_ko23mae1_1",
+    "ya_ko23s1ae1_1",
+    "ya_ko23s2ae1_1",
+    "ya_ko23mae1_3",
+    "ya_ko23mae1_4",
+    "ya_ko23mae2_1",
+    "ya_koumae2_1",
+    "ya_koumae2_2",
+    "ya_ko23mal03x_1",
+    "ya_ko23mal13x_1",
+    "ya_ko23mal13_1",
+    "ya_ko23mal23_1",
+    "ya_ko23mal23_2",
+    "ya_koumal22_1",
+    "ya_koumal22_2",
+    "ya_kok22mal22_1",
+    "ya_koumal23_1",
+    "ya_kot14mal22_1",
+    "ya_kot14mal23_1"
+  ],
+  "arrow / コイト電工 / D型灯器": [
+    "ya_ko23mde1_3",
+    "ya_ko23mde1f_3",
+    "ya_ko23mde2_3",
+    "ya_koumde2_3",
+    "ya_ko23mdl13_3",
+    "ya_koumdl22_3",
+    "ya_kok22mdl22_3",
+    "ya_ko23mdl23_3",
+    "ya_koumdl23_3",
+    "ya_kot14mdl23_3"
+  ],
+  "arrow / コイト電工 / T型灯器": [
+    "ya_koumtl12_1",
+    "ya_koumtl12n_3",
+    "ya_koumtl12_3",
+    "ya_kok22mtl12_1",
+    "ya_kok22mtl12_3",
+    "ya_kok22mtl12_4",
+    "ya_kot14mtl12_1",
+    "ya_kot14mtl13_1",
+    "ya_kot14mtl23_1",
+    "ya_kot14mtl23_2",
+    "ya_kot14mtl23_3",
+    "ya_kok22mtl22_1",
+    "ya_kok22mtl22_3",
+    "ya_kok22mtl22_4",
+    "ya_kot14mtl22_1",
+    "ya_kot14mtl22_2",
+    "ya_kot14mtl32_3",
+    "ya_kot14mtl33_3",
+    "ya_kot14mtl22_4"
+  ],
+  "arrow / コイト電工 / フラット型灯器": [
+    "ya_kot14mutc12_3",
+    "ya_kot14mutc13_1",
+    "ya_kot14mutc22_1",
+    "ya_kot14mutc22_3",
+    "ya_kot14sutc22_3"
+  ],
+  "arrow / 日本信号 / 角形灯器": [
+    "ya_ns0sk11_1",
+    "ya_ns0mk31_1",
+    "ya_ns23mk31_1"
+  ],
+  "arrow / 日本信号 / 三協製ボディ灯器": [
+    "ya_ns0sp11_1",
+    "ya_ns24mp11_1",
+    "ya_ns24mp1e_1",
+    "ya_ns24mp1e_3",
+    "ya_ns0lf1_1",
+    "ya_ns0lf1_3",
+    "ya_ns24lf1_2",
+    "ya_ns24lf1_3s",
+    "ya_ns24mjpn1_1",
+    "ya_nsumjpn1_1",
+    "ya_nsumjpn1_3",
+    "ya_nsumjpk22_1",
+    "ya_nsumjpk22_2",
+    "ya_nsumjpk22_3"
+  ],
+  "arrow / 日本信号 / 丸型灯器": [
+    "ya_ns23ms31_1",
+    "ya_ns23s1s31_1",
+    "ya_ns23ms31g_1",
+    "ya_ns23ms31_3",
+    "ya_ns23s1s31_3",
+    "ya_ns23s2s31_3",
+    "ya_ns23ms3e2_1",
+    "ya_ns23s1s3e2_1",
+    "ya_ns23s2s3e2_1",
+    "ya_ns23ms3e2_3",
+    "ya_ns23s2s3e2_3",
+    "ya_ns0ms11_1",
+    "ya_ns0ss11_1",
+    "ya_ns0ss21_1",
+    "ya_ns23ms21_1",
+    "ya_ns23ss2g_1"
+  ],
+  "arrow / 日本信号 / 信号電材ボディ灯器": [
+    "ya_ns0mdza1_1",
+    "ya_ns0sdza1_1",
+    "ya_ns0mdzae1_1",
+    "ya_ns0mdzan1_1",
+    "ya_ns0mdzdn1_1"
+  ],
+  "arrow / 日本信号 / コイトボディ灯器": [
+    "ya_nsum1166b"
+  ],
+  "arrow / 日本信号 / アルミ製分割型灯器": [
+    "ya_ns23mae1_1",
+    "ya_ns23mae1_2",
+    "ya_ns23mae1_3",
+    "ya_ns23man1_1",
+    "ya_ns0m1097a",
+    "ya_ns0m1097c",
+    "ya_ns0m1097b",
+    "ya_nsum1105a",
+    "ya_nsum1106a",
+    "ya_nsum1107a",
+    "ya_nsk22m1105a",
+    "ya_nsk22m1106a",
+    "ya_nsk22m1107a"
+  ],
+  "arrow / 日本信号 / アルミ製一体型灯器": [
+    "ya_nsum1111b",
+    "ya_nsum1110g",
+    "ya_nsk22m1123k",
+    "ya_nsk22m1122n",
+    "ya_nsum1123a",
+    "ya_nsum1122g",
+    "ya_nst14m1123a"
+  ],
+  "arrow / 日本信号 / 薄型灯器1世代": [
+    "ya_nsum1154a",
+    "ya_nsum1159a",
+    "ya_nsum1153g",
+    "ya_nsk22m1152a",
+    "ya_nsk22m1132g",
+    "ya_nsk22m1142b",
+    "ya_nst14m1154a",
+    "ya_nst14m1159a",
+    "ya_nst14m1153g",
+    "ya_nst14m1142b",
+    "ya_nst14m1171a",
+    "ya_nst14m1172a",
+    "ya_nst14m1170d",
+    "ya_nsk22m1173a",
+    "ya_nsk22m1162a",
+    "ya_nsk22m1151k"
+  ],
+  "arrow / 日本信号 / 薄型灯器2世代": [
+    "ya_nst14m1178a",
+    "ya_nst14m1182a",
+    "ya_nst14m1176d",
+    "ya_nsk22m1179a",
+    "ya_nsk22m1183a",
+    "ya_nsk22m1177d"
+  ],
+  "arrow / 日本信号 / 薄型灯器3世代": [
+    "ya_nst14s1189b",
+    "ya_nst14s1192a",
+    "ya_nst14s1191c",
+    "ya_nst14s1198c",
+    "ya_nst14s1202c",
+    "ya_nsk47s1204a",
+    "ya_nsk47s1203c"
+  ],
+  "arrow / 京三製作所 / 角形灯器": [
+    "ya_ky0skt3_1",
+    "ya_ky0mkz3_1",
+    "ya_ky0skz3_1",
+    "ya_ky23mkt4_1"
+  ],
+  "arrow / 京三製作所 / 三協製ボディ灯器": [
+    "ya_ky24mp11_1",
+    "ya_ky24mp11_3",
+    "ya_ky24sp11_1",
+    "ya_ky24mp1e_1",
+    "ya_ky24mp1e_3",
+    "ya_ky24mp1k13_1",
+    "ya_ky24lf11_1",
+    "ya_ky24lf11_3",
+    "ya_ky24mjpn1_1",
+    "ya_kyumjpn1_1",
+    "ya_kyumjpn1_2",
+    "ya_kyumjpk2_1",
+    "ya_kyumjpk2_2",
+    "ya_kyumjpk2_3",
+    "ya_kyumja1k2_1",
+    "ya_kyumja1k2_2",
+    "ya_kyumja1k2_3",
+    "ya_kyumja2k2_1",
+    "ya_kyumja2k2_2",
+    "ya_kyumjtk2_1",
+    "ya_kyumjtk2_3"
+  ],
+  "arrow / 京三製作所 / 丸型灯器": [
+    "ya_ky23ms21_1",
+    "ya_ky23ms31_1",
+    "ya_ky23ms31_3",
+    "ya_ky23ss31_1",
+    "ya_ky23ms3e2_1",
+    "ya_ky23ms3e2_3",
+    "ya_ky23ss3e2_1",
+    "ya_ky23ss3e2_3",
+    "ya_ky23msk13_1",
+    "ya_ky23ms3k13_3",
+    "ya_ky0ms11_1",
+    "ya_ky0ss12_1",
+    "ya_ky23ms12_1"
+  ],
+  "arrow / 京三製作所 / 信号電材ボディ灯器": [
+    "ya_ky23mdza1_1",
+    "ya_ky23sdza1_1",
+    "ya_ky23mdzak13_1",
+    "ya_ky23mdzae1_1",
+    "ya_ky0mdzae1_2",
+    "ya_ky23mdzae1_3",
+    "ya_ky23sdzae1_1",
+    "ya_ky0mdzde1_1",
+    "ya_ky0mdzde1_3",
+    "ya_ky0mdzdk2_1",
+    "ya_kyt14msd3k2_1",
+    "ya_kyt14msd3k2_3",
+    "ya_kyt14ssmk52_1",
+    "ya_kyt14ssmk52_2",
+    "ya_kyt14ssmk52_3"
+  ],
+  "arrow / 京三製作所 / アルミ製分割型灯器": [
+    "ya_ky23ma1_1",
+    "ya_ky23ma1_3",
+    "ya_ky23sa1_1",
+    "ya_ky23mae1_1",
+    "ya_ky23mae1_3",
+    "ya_ky23sae1_1",
+    "ya_ky23mak13_1",
+    "ya_ky23mak13_3"
+  ],
+  "arrow / 京三製作所 / VLA(通称かまぼこ)": [
+    "ya_ky23mla1_1",
+    "ya_ky23mla1_3",
+    "ya_ky23mlae1_1",
+    "ya_ky23mlae1_3",
+    "ya_kyumlae1_1",
+    "ya_kyumlan1_1",
+    "ya_ky23mlak22_1",
+    "ya_ky23mlak23_1",
+    "ya_ky23mlak23_3",
+    "ya_ky23mlak33_1",
+    "ya_ky23mlak33_3",
+    "ya_kyumlak33_1"
+  ],
+  "arrow / 京三製作所 / VAC(通称おまる)": [
+    "ya_kyumac1_1",
+    "ya_kyumac1_3",
+    "ya_kyumace1_1",
+    "ya_kyumace1_3",
+    "ya_kyumacn1_1",
+    "ya_kyumack22_1",
+    "ya_kyumack22_3",
+    "ya_kyumack33_1",
+    "ya_kyumack33_3"
+  ],
+  "arrow / 京三製作所 / VAT(薄型1世代)": [
+    "ya_kyumatk22_1",
+    "ya_kyumatk22_2",
+    "ya_kyumatk22_3",
+    "ya_kyk22matk22_1",
+    "ya_kyk22matk22_2",
+    "ya_kyk22matk22_3",
+    "ya_kyt14matk22_1",
+    "ya_kyt14matk32_2",
+    "ya_kyt14matk32_3",
+    "ya_kyt14matk32_4",
+    "ya_kyumatk33_1",
+    "ya_kyumatk33_2",
+    "ya_kyumatk33_3",
+    "ya_kyt14matk33_1"
+  ],
+  "arrow / 京三製作所 / VSS(薄型3世代)": [
+    "ya_kyt14mssk32_1",
+    "ya_kyt14mssk32_2",
+    "ya_kyt14mssk32_3",
+    "ya_kyk22mssk32_1",
+    "ya_kyk22mssk32_3"
+  ],
+  "arrow / 信号電材 / アルミ製分割型灯器": [
+    "ya_sd0ma1_1",
+    "ya_sd0ma1_2",
+    "ya_sd0ma1_3",
+    "ya_sd0mae1_1",
+    "ya_sd0mae1_2",
+    "ya_sd0mae1_3",
+    "ya_sd0man1_1",
+    "ya_sd0san1_1",
+    "ya_sd0man1_2",
+    "ya_sd0man1_3",
+    "ya_sd0mak12_1",
+    "ya_sd0mak13t_1",
+    "ya_sd0mak13_1",
+    "ya_sd0mak13_2"
+  ],
+  "arrow / 信号電材 / アルミ製一体型灯器": [
+    "ya_sd0mdn1_1",
+    "ya_sdumde1_1",
+    "ya_sdumde1_2",
+    "ya_sdumde1_3",
+    "ya_sd0mdk12_1",
+    "ya_sd0mdk12_3",
+    "ya_sd0mdk13_1",
+    "ya_sd0mdk13_2",
+    "ya_sd23mdk13_3",
+    "ya_sdumdk12_1",
+    "ya_sdumdk12_2",
+    "ya_sdumdk12_3",
+    "ya_sdumdk23_1",
+    "ya_sdumdk12_3s"
+  ],
+  "arrow / 信号電材 / 薄型灯器": [
+    "ya_sdumt1k2_1",
+    "ya_sdumt1k2_3",
+    "ya_sdumt11k2_3",
+    "ya_sdk22mt1k2_1",
+    "ya_sdk22mt1k2_2",
+    "ya_sdk22mt1k2_3",
+    "ya_sdk22mt11k2_3",
+    "ya_sdk22mt1k2_4",
+    "ya_sdumt2e2_3",
+    "ya_sdumt2sk2_1",
+    "ya_sdumt2k2_1",
+    "ya_sdumt2k3_1",
+    "ya_sdumt2k3_2",
+    "ya_sdumt2k3_3",
+    "ya_sdk22mt2k2_1",
+    "ya_sdk22mt2k2_2",
+    "ya_sdk22mt2k3_3",
+    "ya_sdt14mt2k2_1",
+    "ya_sdt14mt2k2_2",
+    "ya_sdt14mt3k2_1",
+    "ya_sdt14mt3k2_2",
+    "ya_sdt14mt3k2_3"
+  ],
+  "arrow / 信号電材 / 薄型フードレス仕様": [
+    "ya_sdt14mhl1k2_3",
+    "ya_sdt14mhl2k2_1",
+    "ya_sdt14shl3k2_1",
+    "ya_sdt14shl3k2_2",
+    "ya_sdt14shl3k2_3"
+  ],
+  "arrow / 松下電器 / FRP製灯器": [
+    "ya_mt0mf21_1"
+  ],
+  "arrow / 松下電器 / 三協製丸型灯器": [
+    "ya_mt0mp21_1",
+    "ya_mt0mp21_3",
+    "ya_mt0sp21_1",
+    "ya_mt24mp21_1",
+    "ya_mt24mp2e1_1",
+    "ya_mt24mp2k13_1",
+    "ya_mt24mp2k13_3",
+    "ya_mtulfk13_1",
+    "ya_mt24lfk13_3s"
+  ],
+  "arrow / 松下電器 / 京三製分割型灯器": [
+    "ya_mt23mkya1_1",
+    "ya_mt23mkyae1_1",
+    "ya_mt23mkyak13_1",
+    "ya_mt23mkyak13_3",
+    "ya_mt23mkyd1_1",
+    "ya_mt23mkydn1_1",
+    "ya_mt23mkydk13_1"
+  ],
+  "arrow / 松下電器 / 三協製分割型灯器": [
+    "ya_mtumjan1_1",
+    "ya_mtumjak13_1",
+    "ya_mtumjak13_2",
+    "ya_mtumjak22_1",
+    "ya_mtumjak22_3",
+    "ya_mtumjak22_3n",
+    "ya_mt24mjpn1_1",
+    "ya_mtumjpk12_1",
+    "ya_mtumjpk12_2",
+    "ya_mtumjpk12_3"
+  ],
+  "arrow / 三協高分子 / 樹脂丸型灯器": [
+    "ya_sb0mp21_1",
+    "ya_sb24mp2e_1"
+  ],
+  "arrow / 三協高分子 / 厚型分割型灯器": [
+    "ya_sbumjp1n_1",
+    "ya_sbumjp1k2_1",
+    "ya_sbt14mjp1k2_1",
+    "ya_sbumja1n_1",
+    "ya_sbumja1k2_1"
+  ],
+  "arrow / 三協高分子 / 薄型1世代灯器": [
+    "ya_sbumt1k2_1",
+    "ya_sbt14mt1k2_1",
+    "ya_sbt14mt1k2_2",
+    "ya_sbt14mt1k2_3",
+    "ya_sbk22mt1k2_3"
+  ],
+  "arrow / 三協高分子 / 薄型2世代灯器": [
+    "ya_sbt14mt2k2_3"
+  ],
+  "arrow / 星和電機 / 厚型分割型灯器": [
+    "ya_seumak2_1",
+    "ya_seumak2_2",
+    "ya_seumak2_3",
+    "ya_sek22mak2_1",
+    "ya_sek22mak2_3"
+  ],
+  "arrow / 星和電機 / 薄型分割型灯器": [
+    "ya_sek22mtk2_1",
+    "ya_sek22mtk2_2",
+    "ya_sek22mtk2_3",
+    "ya_set14mtk2_1"
+  ],
+  "arrow / 星和電機 / 信号電材ボディ灯器": [
+    "ya_set14mdzk2_1",
+    "ya_set14mdzk2_2",
+    "ya_set14mdzk2_3",
+    "ya_set14sdzk2_1",
+    "ya_set14sdzk2_2"
+  ],
+  "pedestrian / コイト電工 / PV(オニギリ)型灯器": [
+    "ho_ko0d21",
+    "ho_ko0d22",
+    "ho_ko0d31",
+    "ho_ko30d31",
+    "ho_ko30d41",
+    "ho_koud41",
+    "ho_kot14d41",
+    "ho_ko30dn1",
+    "ho_ko30dn2",
+    "ho_koudn2f",
+    "ho_koudn2",
+    "ho_koudk11",
+    "ho_koudk12",
+    "ho_koudc1",
+    "ho_koudc2",
+    "ho_koudc3",
+    "ho_koudc4",
+    "ho_kot14dc4",
+    "ho_koudc4j8",
+    "ho_ko0dc4j8",
+    "ho_kot14dc4j8",
+    "ho_koudc4j10",
+    "ho_ko0dc4j10"
+  ],
+  "pedestrian / コイト電工 / 三協製灯器": [
+    "ho_ko0p11",
+    "ho_ko29p11"
+  ],
+  "pedestrian / コイト電工 / 信号電材ボディ灯器": [
+    "ho_kok25dztk2"
+  ],
+  "pedestrian / コイト電工 / T型灯器1世代": [
+    "ho_kout11c4",
+    "ho_kok25t11c4",
+    "ho_kot14t11c4",
+    "ho_kot14t11k3",
+    "ho_kok25t11k3",
+    "ho_ko0t11c4j8",
+    "ho_kot14t11c4j10"
+  ],
+  "pedestrian / コイト電工 / T型灯器2世代": [
+    "ho_kot14t21c4",
+    "ho_kot14t21k3",
+    "ho_kok25t21k3",
+    "ho_kot14t22c4",
+    "ho_kot14t22k3",
+    "ho_kok25t22k3",
+    "ho_kot14t21c4j8",
+    "ho_kot14t21c4j10",
+    "ho_kot14t22c4j10"
+  ],
+  "pedestrian / 日本信号 / 弁当箱型灯器": [
+    "ho_ns0s11",
+    "ho_ns0s12",
+    "ho_ns0s22",
+    "ho_ns0s22w",
+    "ho_ns30s23",
+    "ho_ns30s24"
+  ],
+  "pedestrian / 日本信号 / FRP製灯器": [
+    "ho_ns0f12",
+    "ho_ns0f13"
+  ],
+  "pedestrian / 日本信号 / 三協製ボディ灯器": [
+    "ho_ns0p11",
+    "ho_ns29p12",
+    "ho_nsupn2"
+  ],
+  "pedestrian / 日本信号 / 金属製六角型灯器": [
+    "ho_ns30d13",
+    "ho_nsu1315a",
+    "ho_nst141315a",
+    "ho_ns30d14",
+    "ho_nsu1315ad",
+    "ho_nst141320a"
+  ],
+  "pedestrian / 日本信号 / 信号電材ボディ灯器": [
+    "ho_ns30dzd1n",
+    "ho_nsu1313d",
+    "ho_ns30dzd2n",
+    "ho_nsu1313"
+  ],
+  "pedestrian / 日本信号 / 薄型灯器1世代": [
+    "ho_ns0_1321a",
+    "ho_nst14_1321a",
+    "ho_ns0_1328a",
+    "ho_nsk25_1328d",
+    "ho_ns0_1327a",
+    "ho_nst14_1328a",
+    "ho_nsk25_1329d"
+  ],
+  "pedestrian / 日本信号 / 薄型灯器2世代": [
+    "ho_nst14_1331a",
+    "ho_nst14_1333a",
+    "ho_nsk25_1332d",
+    "ho_nsk25_1334d",
+    "ho_nst14_1337a",
+    "ho_nst14_1339a",
+    "ho_nsk25_1338d",
+    "ho_nst14_1340d",
+    "ho_nst14_1344a",
+    "ho_nst14_1346a2"
+  ],
+  "pedestrian / 京三製作所 / 弁当箱型灯器": [
+    "ho_ky0s12",
+    "ho_ky0s12f",
+    "ho_ky30s23",
+    "ho_ky30s24"
+  ],
+  "pedestrian / 京三製作所 / FRP製灯器": [
+    "ho_ky29f13"
+  ],
+  "pedestrian / 京三製作所 / 三協製ボディ灯器": [
+    "ho_ky0p11",
+    "ho_ky29p12",
+    "ho_kyupn2",
+    "ho_kyupk1",
+    "ho_kyujtk21j8"
+  ],
+  "pedestrian / 京三製作所 / 金属製六角型灯器": [
+    "ho_ky30d13",
+    "ho_ky30d14",
+    "ho_ky30d1n1",
+    "ho_kyud13",
+    "ho_ky30dc0",
+    "ho_kyudc2"
+  ],
+  "pedestrian / 京三製作所 / コイトボディ灯器": [
+    "ho_ky30kosn2",
+    "ho_kyukosc3",
+    "ho_kyt14sd2c2",
+    "ho_kyt14sd2k1",
+    "ho_kyt14sd2k2",
+    "ho_kyt14sm2k2",
+    "ho_kyt14sd2k2j8",
+    "ho_kyk25sd2k1",
+    "ho_kyk25sd2k2",
+    "ho_kyk25sd2k2j8"
+  ],
+  "pedestrian / 京三製作所 / 信号電材ボディ灯器": [
+    "ho_ky30dzd1n",
+    "ho_ky30dzd2n"
+  ],
+  "pedestrian / 京三製作所 / PLA(通称おまる)": [
+    "ho_kyula11",
+    "ho_kyula12",
+    "ho_kyula13",
+    "ho_kyula1n1",
+    "ho_kyula1n2",
+    "ho_kyula1l1",
+    "ho_kyula1l2",
+    "ho_kyula1c2",
+    "ho_kyula21",
+    "ho_kyula2n2",
+    "ho_kyula2l2",
+    "ho_kyula2c2"
+  ],
+  "pedestrian / 京三製作所 / PAT(薄型1世代)": [
+    "ho_kyuatc2",
+    "ho_kyt14atc2",
+    "ho_kyk25atc2",
+    "ho_kyk25atk2"
+  ],
+  "pedestrian / 京三製作所 / PSP(薄型2世代)": [
+    "ho_kyt14spc2",
+    "ho_kyk25spk2"
+  ],
+  "pedestrian / 京三製作所 / PSK(薄型3世代)": [
+    "ho_kyt14skc2",
+    "ho_kyt14skk2",
+    "ho_kyt14skk2j8",
+    "ho_kyk25skk2",
+    "ho_kyk25skk2j8"
+  ],
+  "pedestrian / 信号電材 / アルミ製厚型灯器": [
+    "ho_sid30d11",
+    "ho_sid30d21",
+    "ho_sid30d22",
+    "ho_sid30d32",
+    "ho_sid30d42",
+    "ho_sidud42",
+    "ho_sidt14d42",
+    "ho_sidudl1",
+    "ho_sidudc1",
+    "ho_sidt14dc1",
+    "ho_siduk1",
+    "ho_sidudc1j8"
+  ],
+  "pedestrian / 信号電材 / 薄型灯器": [
+    "ho_sidut1c1",
+    "ho_sidk25t1c1",
+    "ho_sidt14t1c1",
+    "ho_sidut1k1",
+    "ho_sidk25t1k1",
+    "ho_sidt14t1k1",
+    "ho_sidt14t2c1",
+    "ho_sidk25t2k1",
+    "ho_sidt14t2k1",
+    "ho_sidt14t2k2",
+    "ho_sidt14th2k2",
+    "ho_sidut1c1j8",
+    "ho_sidut1c1j10",
+    "ho_sidt14t1c1j10",
+    "ho_sidk25t1k1j8",
+    "ho_sidt14t2k2j8"
+  ],
+  "pedestrian / 信号電材 / コイトボディ灯器": [
+    "ho_sidt14kot2c1j10"
+  ],
+  "pedestrian / 松下電器 / FRP製灯器": [
+    "ho_mt0f11",
+    "ho_mt0f21"
+  ],
+  "pedestrian / 松下電器 / 三協製樹脂灯器": [
+    "ho_mt0p11",
+    "ho_mt29p12",
+    "ho_mt29pn2",
+    "ho_mtupn2",
+    "ho_mtupk1"
+  ],
+  "pedestrian / 松下電器 / 京三製六角型灯器": [
+    "ho_mt30d12",
+    "ho_mt30dn1"
+  ],
+  "pedestrian / 松下電器 / 京三製PLA型灯器": [
+    "ho_mt30la11",
+    "ho_mt30la1n1",
+    "ho_mtula11",
+    "ho_mtula1n2",
+    "ho_mtula1k1",
+    "ho_mtula2k1"
+  ],
+  "pedestrian / 三協高分子 / 樹脂(純正)灯器": [
+    "ho_sb0p12",
+    "ho_sb29p12",
+    "ho_sb29pn2",
+    "ho_sbupn2"
+  ],
+  "pedestrian / 三協高分子 / 京三ボディ灯器": [
+    "ho_sbula2n2",
+    "ho_sbula2k1",
+    "ho_sbk25at1j81"
+  ],
+  "pedestrian / 三協高分子 / 薄型分割型灯器": [
+    "ho_sbutac1"
+  ],
+  "pedestrian / 三協高分子 / 薄型一体型灯器": [
+    "ho_sbutdc1",
+    "ho_sbt14tdc1",
+    "ho_sbt14tdk2",
+    "ho_sbk25tdk2",
+    "ho_sbt14tdc1j81",
+    "ho_sbt14tdc1j82",
+    "ho_sbk25tdk1j81",
+    "ho_sbt14tdk1j82"
+  ],
+  "pedestrian / 星和電機 / 厚型灯器": [
+    "ho_seudc1",
+    "ho_seudc1j8s",
+    "ho_seudc1j8"
+  ],
+  "pedestrian / 星和電機 / 薄型灯器": [
+    "ho_seutc1",
+    "ho_set14tc1",
+    "ho_sek25tc1",
+    "ho_sek25tk1",
+    "ho_seutc1j8",
+    "ho_set14tc1j8",
+    "ho_seutc1j10",
+    "ho_sek25tk1j8"
+  ],
+  "pedestrian / 星和電機 / 信号電材ボディ灯器": [
+    "ho_set14dzc1",
+    "ho_set14dzk2",
+    "ho_set14dztc1j8",
+    "ho_sek25dztk2j8"
+  ],
+  "horizontal / コイト電工 / 3M製": [
+    "h_ko0s3m131"
+  ],
+  "horizontal / 三協高分子 / 薄型250φ": [
+    "h_sbt14smtk3",
+    "h_sbt14smtfk3"
+  ],
+  "horizontal / 星和電機 / 厚型分割": [
+    "h_swt14mnst2k3"
+  ],
+  "horizontal / 住友電気工業 / NS製金属二代目": [
+    "h_se0snss21"
+  ],
+  "horizontal / 住友電気工業 / 三協製樹脂丸型": [
+    "h_se0mp11",
+    "h_se0sp11",
+    "h_se0mp21",
+    "h_se0sp21",
+    "h_se0mp2e"
+  ],
+  "horizontal / 名古屋電機工業 / 懸垂型": [
+    "n_nw0sx4_1",
+    "n_nw0spvx4_1"
+  ],
+  "horizontal / オムロン / 三協製樹脂丸型": [
+    "h_om0mp11",
+    "h_om0sp11",
+    "h_om0mp21",
+    "h_om0sp21",
+    "h_om24mp21",
+    "h_om24sp21",
+    "h_om0mp2e",
+    "h_om0sp2e"
+  ],
+  "horizontal / オムロン / 京三製アルミ分割型": [
+    "h_om23mkya1e"
+  ],
+  "horizontal / オムロン / 電材製アルミ薄型": [
+    "h_omt14mdzt3k4",
+    "h_omt14sdzhl3k5"
+  ],
+  "horizontal / 交通システム電機 / 小糸工業角型": [
+    "h_rk0sk11",
+    "h_rk0wsk11",
+    "h_rk0sk21",
+    "h_rk23sk21",
+    "h_rk23wsk21"
+  ],
+  "horizontal / 交通システム電機 / 小糸工業丸型": [
+    "h_rk0ms12",
+    "h_rk0ss12",
+    "h_rk23ms21",
+    "h_rk24sp2z"
+  ],
+  "horizontal / 交通システム電機 / 小糸工業FRP": [
+    "h_rk0sf21"
+  ],
+  "horizontal / 三工社 / 小糸工業角型": [
+    "h_sk0skok11"
+  ],
+  "horizontal / 三工社 / 日本信号製角型": [
+    "h_sk0snsk11",
+    "h_sk0wsnsk11",
+    "h_sk0snsk21",
+    "h_sk0wsnsk21"
+  ],
+  "horizontal / 三工社 / 京三製作所角型": [
+    "h_sk0sksk11",
+    "h_sk0wsksk11"
+  ],
+  "horizontal / 三工社 / 日本信号製薄型": [
+    "h_skt14mnstk1",
+    "h_skk22mnstk1",
+    "h_skk22snstk1"
+  ],
+  "vertical / 日本信号 / コイト製D型": [
+    "3v_nsum1165c",
+    "3v_nsum1165db"
+  ],
+  "vertical / 信号電材 / 薄型": [
+    "v_sdumt2k3",
+    "v_sdust2k3",
+    "v_sdumt2k4",
+    "v_sdumt2k3s",
+    "v_sdumt2k3a",
+    "v_sdt14mt2k3",
+    "v_sdt14mt2c3",
+    "v_sdt14mt3c2"
+  ],
+  "vertical / 星和電機 / 日本信号製灯器": [
+    "v_swt14nst2k3"
+  ],
+  "vertical / 交通システム電機 / 小糸製角型": [
+    "v_rk0sk10",
+    "v_rk0ssk10"
+  ],
+  "vertical / 住友電気工業 / 三協製樹脂丸型": [
+    "v_sm0mp11",
+    "v_sm0sp11",
+    "v_sm0msp11",
+    "v_sm0mp1e"
+  ],
+  "vertical / オムロン / 三協製樹脂丸型": [
+    "v_om0mp11",
+    "v_om0sp11",
+    "v_om0mp21",
+    "v_om0sp21",
+    "v_om0mp2e1",
+    "v_om24mp21",
+    "v_om24sp21",
+    "v_om24mp2e1"
+  ],
+  "vertical / オムロン / 京三製アルミ分割型": [
+    "v_om23mkyae0",
+    "v_om23skyae0"
+  ],
+  "vertical / オムロン / 電材製LED": [
+    "v_omt14mdzt3k4",
+    "v_omt14sdzhl3k5"
+  ],
+  "vertical / 三工社 / 日本信号製角型": [
+    "v_sk0ssk10"
+  ],
+  "vertical / 三工社 / 日本信号製薄型I型": [
+    "v_skumnstk1",
+    "v_skt14mnstk1",
+    "v_skk22mnstk1"
+  ],
+  "arrow / 京三製作所 / コイト製A型": [
+    "ya_kyumkoakl22_1"
+  ],
+  "arrow / 信号電材 / 樹脂分割型": [
+    "ya_sdumpk2_1",
+    "ya_sdumpk2_2",
+    "ya_sdumpk2_3"
+  ],
+  "arrow / 信号電材 / コイト製": [
+    "ya_sdt14mkout2k2_1"
+  ],
+  "arrow / 三協高分子 / 京三灯箱": [
+    "ya_sbumkyack22_1"
+  ],
+  "arrow / 三協高分子 / 薄型3世代": [
+    "ya_sbt14st3k2_1",
+    "ya_sbt14st3k2_2",
+    "ya_sbt14st3k2_3",
+    "ya_sbt14st3fk2_1",
+    "ya_sbt14st3fk2_3"
+  ],
+  "arrow / 星和電機 / 日本信号製薄型": [
+    "ya_set14mnst22_1"
+  ],
+  "arrow / 三工社 / NS製薄型ボディ灯器": [
+    "ya_skumnstk22_1",
+    "ya_skt14mnstk22_1",
+    "ya_skk22mnstk22_1",
+    "ya_skk22mnstk22_3"
+  ],
+  "arrow / オムロン / 三協製樹脂丸形灯器": [
+    "ya_om0mp21_1",
+    "ya_om24mp21_1",
+    "ya_om24sp21_1",
+    "ya_om24mp2e_1",
+    "ya_om24mjpn_1",
+    "ya_omumjpn_1"
+  ],
+  "arrow / オムロン / 電材製薄型灯器": [
+    "ya_omt14mdzt3k2_1",
+    "ya_omt14sdzhl2_1",
+    "ya_omt14sdzhl2_2",
+    "ya_omt14sdzhl2_3"
+  ],
+  "arrow / 住友電気工業 / NS製二世代丸形灯器": [
+    "ya_sm0mnss21_1"
+  ],
+  "arrow / 名古屋電機工業 / NS製小型灯器": [
+    "ya_nwt14sns1192"
+  ],
+  "arrow / 関西シグナルサービス / NS製小型灯器": [
+    "ya_ksgt14sns1192",
+    "ya_ksgt14sns1222"
+  ],
+  "pedestrian / 星和電機 / 3社薄型1世代ボディ灯器": [
+    "ho_set14kotc1j8"
+  ],
+  "pedestrian / 星和電機 / NSボディ灯器": [
+    "ho_set14nst22c1"
+  ],
+  "pedestrian / 三工社 / 日本信号製": [
+    "ho_sk0nss11"
+  ],
+  "pedestrian / 三工社 / 小糸工業製": [
+    "ho_sk0kod11"
+  ],
+  "pedestrian / 交通システム電機 / 小糸製": [
+    "ho_rk0kod10",
+    "ho_rk0kod11",
+    "ho_rk30kod12",
+    "ho_rk30kod21"
+  ],
+  "pedestrian / 交通システム電機 / 電材製": [
+    "ho_rk30dzdn1",
+    "ho_rk30dzdn2",
+    "ho_rkudzdn2"
+  ],
+  "pedestrian / オムロン / 三協製樹脂灯器": [
+    "ho_om29p12"
+  ],
+  "pedestrian / オムロン / 京三製": [
+    "ho_om30kyd12",
+    "ho_om30kyla11",
+    "ho_omukyla11",
+    "ho_omukyla1n2"
+  ],
+  "pedestrian / オムロン / 電材製薄型灯器": [
+    "ho_omt14dzt2c1",
+    "ho_omt14dzt2k1",
+    "ho_omt14dzth2k1"
+  ],
+  "pedestrian / 住友電気工業 / 三協製樹脂灯器": [
+    "ho_sm0p12",
+    "ho_sm29p12"
+  ],
+  "pedestrian / 関西シグナルサービス / NS製薄型灯器": [
+    "ho_ksgt14ns1344",
+    "ho_ksgt14ns1346"
+  ],
+  "horizontal / 三工社 / 日本信号製一体型": [
+    "h_skumnsdk1"
+  ],
+  "vertical / オムロン / 三協製アルミ分割型": [
+    "v_omumjas1"
+  ],
+  "vertical / オムロン / 京三製アルミ一体型": [
+    "v_om23mkyde0"
+  ],
+  "vertical / 三工社 / 日本信号製厚型": [
+    "v_skumnsdk1"
+  ],
+  "arrow / 三工社 / NS製厚型ボディ灯器": [
+    "ya_skumnsdk22_1"
+  ]
+}

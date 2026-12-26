@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict'
+import {run} from './browser.mjs'
+process.argv.push('--survey')
+await run(async(page,url)=>{
+  await page.goto(url,{waitUntil:'networkidle',timeout:90000})
+  await page.locator('body[data-ready]').waitFor()
+  await page.locator('.reference').click()
+  await page.waitForFunction(()=>document.querySelectorAll('dialog img').length>=6)
+  await page.waitForFunction(()=>[...document.querySelectorAll('dialog img')].filter(e=>e.naturalWidth).length>=6)
+  assert.equal(await page.locator('dialog video:not([preload=none])').count(),0)
+  assert.ok(await page.locator('dialog a[download]').count()>=6)
+  const partial=await fetch(url+'private/v_ky23mlae1/0',{headers:{Range:'bytes=0-31'}})
+  assert.equal(partial.status,206)
+  assert.equal((await partial.arrayBuffer()).byteLength,32)
+  await page.keyboard.press('Escape')
+  const absent=await fetch(url+'private/h_ko0mk20?inventory').then(r=>r.json())
+  assert.equal(absent.filter(m=>m.failure==='HTTP 404').length,2)
+  const movieList=await fetch(url+'private/h_ns23sae1?inventory').then(r=>r.json())
+  assert.ok(movieList.some(m=>m.name.endsWith('.mov')))
+  console.log('Local-only photo inspection passed')
+})

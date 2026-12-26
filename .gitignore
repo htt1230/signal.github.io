@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+survey/cache/*
+survey/inbox/*
+!survey/inbox/.gitkeep
+*.tmp
+.local/
+dist/
+signal-library-web.zip

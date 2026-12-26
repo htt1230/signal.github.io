@@ -1,0 +1,371 @@
+{
+  "coverage": {
+    "completePhotoSets": 1712,
+    "partialPhotoSets": 5,
+    "withoutPhotos": 0
+  },
+  "navigation": [
+    "https://sig-nal-z.com/sig_cole/3v_nsi_u.htm",
+    "https://sig-nal-z.com/sig_cole/ya_koi_dz.htm",
+    "https://sig-nal-z.com/sig_cole/new_nt.htm",
+    "https://sig-nal-z.com/sig_cole/omron_p.htm",
+    "https://sig-nal-z.com/sig_cole/3v_sko_c.htm",
+    "https://sig-nal-z.com/sig_cole/ya_sko_nss.htm"
+  ],
+  "gaps": {
+    "h_ko0mk20": {
+      "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko0mk20.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/koito/koito95_2.jpg",
+          "reason": "HTTP 404",
+          "note": "側面は図鑑の代替テキストに撮影漏れの記載あり"
+        },
+        {
+          "url": "https://sig-nal-z.com/sig_pho/koito/koito95_4.jpg",
+          "reason": "HTTP 404",
+          "note": "背面は図鑑の代替テキストに撮影漏れの記載あり"
+        }
+      ]
+    },
+    "h_ko0sk20": {
+      "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko0sk20.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/koito/koito94_4.jpg",
+          "reason": "HTTP 404",
+          "note": "背面は図鑑の代替テキストに撮影漏れの記載あり"
+        }
+      ]
+    },
+    "h_ko23mss3e3": {
+      "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko23mss3e3.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/koito/koito02_m.mp4",
+          "reason": "signature",
+          "note": "取得時の応答は HTTP 200、Content-Length は 0"
+        }
+      ]
+    },
+    "h_ko23ms3e3b": {
+      "source": "https://sig-nal-z.com/sig_cole/koi_h/h_ko23ms3e3b.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/koito/koito01_m.mp4",
+          "reason": "signature",
+          "note": "取得時の応答は HTTP 200、Content-Length は 0"
+        }
+      ]
+    },
+    "h_ns23s1s31g": {
+      "source": "https://sig-nal-z.com/sig_cole/nsig_h/h_ns23s1s31g.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/n_sig/n_sig15_1b.jpg",
+          "reason": "HTTP 404",
+          "note": "点灯切替用の画像。正面の初期画像は別途あり"
+        }
+      ]
+    },
+    "ya_skk22mnstk22_1": {
+      "source": "https://sig-nal-z.com/sig_cole/ire_ya_sho/ya_skk22mnstk22_1.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_sko4_4.jpg",
+          "reason": "HTTP 404",
+          "note": "矢印灯器のタブ内画像"
+        }
+      ]
+    },
+    "ya_omt14sdzhl2_2": {
+      "source": "https://sig-nal-z.com/sig_cole/ire_ya_sho/ya_omt14sdzhl2_2.htm",
+      "failed": [
+        {
+          "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_omr7_2.jpg",
+          "reason": "HTTP 404",
+          "note": "矢印灯器の側面"
+        }
+      ]
+    }
+  },
+  "nonDetail": [
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koito/koito50_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/koito_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koito/koito22_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/koito_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/n_sig/n_sig22_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/n_sig_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/n_sig/n_sigxx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/n_sig_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/n_sig/n_sigxx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/n_sig_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/shinden/shindenxx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/shinden_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/shinden/shindenxx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/shinden_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/matuko/matukoxx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/matuko_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/matuko/matukoxx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/matuko_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/iregular/skobnxx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/sankyo_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/iregular/skobnxx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/sankyo_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/iregular/seiwaxx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/seiwa_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/iregular/seiwaxx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/seiwa_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/iregular/smdn01_6.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/iregrar_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koi_3v/3v_koixx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_koi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koi_3v/3v_koixx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_koi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koi_3v/3v_koi24_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_koi_dz.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/nsig_3v/3v_nsixx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_nsi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/nsig_3v/3v_nsixx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_nsi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_3v/3v_smd1_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_3v/3v_new1_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_3v/3v_ksg1_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/3v_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koi_ya/ya_koi0xx_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_koi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/koi_ya/ya_koi0xx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_koi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/nsig_ya/ya_nsixx_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_nsi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/nsig_ya/ya_nsixx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_nsi_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/sid_3v/3v_sid47_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_sid_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_snk1_r.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_snk_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_skox_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_skox_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_rikx_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_rikx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_omrx_1.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_omrx_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ya_ire_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/nsig_ho/ho_nsixx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ho_nsi_c.htm",
+        "https://sig-nal-z.com/sig_cole/a_setme.htm",
+        "https://sig-nal-z.com/sig_cole/ho_setme.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/nsig_ho/ho_nsixx_r.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ho_nsi_c.htm",
+        "https://sig-nal-z.com/sig_cole/a_setme.htm",
+        "https://sig-nal-z.com/sig_cole/ho_setme.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/mat_ho/ho_matxx_b.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ho_mat_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/mat_ho/ho_matxx_r.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/ho_mat_c.htm"
+      ]
+    },
+    {
+      "url": "https://sig-nal-z.com/sig_pho/ireg_ya/ya_snk5_y.jpg",
+      "reason": "HTTP 404",
+      "lists": [
+        "https://sig-nal-z.com/sig_cole/a_setme.htm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "signal-archive-jp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "survey": "node scripts/server.mjs --survey",
+    "collect": "node scripts/collect.mjs --authorized --html-only && node scripts/manifest.mjs && node scripts/archive.mjs --authorized",
+    "audit": "node scripts/archive.mjs && node scripts/check-media.mjs",
+    "build": "node scripts/package-site.mjs",
+    "compare": "node scripts/compare.mjs",
+    "queue": "node scripts/queue.mjs",
+    "catalog": "node scripts/build-catalog.mjs",
+    "test": "node --test",
+    "render": "node scripts/render.mjs",
+    "validate": "node scripts/validate.mjs",
+    "optics:measure": "node scripts/fit-lights.mjs && node scripts/align-diamonds.mjs && node scripts/compile-optics.mjs && node scripts/optical-error.mjs && node scripts/optical-index.mjs",
+    "optics:render": "node scripts/render-optics.mjs",
+    "optics:compare": "node scripts/compare-optics.mjs",
+    "optics:test": "node scripts/check-lens-ui.mjs",
+    "response:test": "node scripts/check-response.mjs",
+    "response:measure": "node scripts/measure-response.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "cheerio": "1.1.2",
+    "sharp": "0.34.4"
+  }
+}
